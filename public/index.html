@@ -6,17 +6,17 @@
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="alternate icon" href="/favicon.ico">
   <title>Home &amp; Property Services in the Netherlands | Cleannova</title>
-  <meta name="description" content="Explore Cleannova home and property services in the Netherlands: cleaning, dry cleaning, maintenance, electrical, plumbing and decorating. Request a quote.">
+  <meta name="description" content="Explore Cleannova home and property services in the Netherlands: distribution, home cleaning, logistics, concierge services, maintenance, electrical, plumbing and decorating. Request a quote.">
   <link rel="canonical" href="https://cleannova-vercel.vercel.app/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Home &amp; Property Services in the Netherlands | Cleannova">
-  <meta property="og:description" content="Explore Cleannova home and property services in the Netherlands: cleaning, dry cleaning, maintenance, electrical, plumbing and decorating. Request a quote.">
+  <meta property="og:description" content="Explore Cleannova home and property services in the Netherlands: distribution, home cleaning, logistics, concierge services, maintenance, electrical, plumbing and decorating. Request a quote.">
   <meta property="og:url" content="https://cleannova-vercel.vercel.app/">
   <meta property="og:image" content="https://cleannova-vercel.vercel.app/images/cleannova-home-interior.jpg">
   <meta property="og:image:alt" content="Bright, modern home interior">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Home &amp; Property Services in the Netherlands | Cleannova">
-  <meta name="twitter:description" content="Explore Cleannova home and property services in the Netherlands: dry cleaning, home cleaning, maintenance, electrical, plumbing and decorating. Request a quote online.">
+  <meta name="twitter:description" content="Explore Cleannova home and property services in the Netherlands: distribution, home cleaning, logistics, concierge services, maintenance, electrical, plumbing and decorating. Request a quote online.">
   <meta name="twitter:image" content="https://cleannova-vercel.vercel.app/images/cleannova-home-interior.jpg">
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://cleannova-vercel.vercel.app/#organization","name":"Cleannova","url":"https://cleannova-vercel.vercel.app/"},{"@type":"WebSite","@id":"https://cleannova-vercel.vercel.app/#website","name":"Cleannova","url":"https://cleannova-vercel.vercel.app/","publisher":{"@id":"https://cleannova-vercel.vercel.app/#organization"},"inLanguage":["en","nl"]}]}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -597,7 +597,7 @@
     }
 
   </style>
-  <link rel="stylesheet" href="/css/modern-glass.css?v=20261008v8">
+  <link rel="stylesheet" href="/css/modern-glass.css?v=20261022v7">
   <script src="/js/modern-ui.js?v=20261008v7" defer></script>
 </head>
 <body>
@@ -630,7 +630,19 @@
       <nav>
         <a href="/#home" onclick="navigateHomeSection('home', event)" data-i18n="navHome">Home</a>
         <a href="/#about" onclick="navigateHomeSection('about', event)" data-i18n="navAbout">About</a>
-        <a href="/#services" onclick="navigateHomeSection('services', event)" data-i18n="navServices">Services</a>
+        <div class="nav-dropdown">
+          <a href="/#services" onclick="navigateHomeSection('services', event)" data-i18n="navServices">Services</a>
+          <div class="dropdown-menu">
+            <a href="/distribution.html" data-i18n="navDistribution">Distribution</a>
+            <a href="/home-cleaning.html" data-i18n="navHomeClean">Home Cleaning</a>
+            <a href="/logistics.html" data-i18n="navLogistics">Logistics</a>
+            <a href="/concierge-services.html" data-i18n="navConcierge">Concierge Services</a>
+            <a href="/maintenance.html" data-i18n="navMaint">Maintenance</a>
+            <a href="/electrical.html" data-i18n="navElec">Electrical</a>
+            <a href="/plumbing.html" data-i18n="navPlumb">Plumbing</a>
+            <a href="/decorating.html" data-i18n="navDeco">Decorating</a>
+          </div>
+        </div>
         <a href="/#why-us" onclick="navigateHomeSection('why-us', event)" data-i18n="navWhy">Why Us</a>
         <a href="/#contact" onclick="navigateHomeSection('contact', event)" data-i18n="navContact">Contact</a>
       </nav>
@@ -648,8 +660,10 @@
   <!-- Mobile nav -->
   <div class="mobile-overlay" id="mobileOverlay" onclick="toggleMobile()"></div>
   <div class="mobile-nav" id="mobileNav">
-    <a href="/dry-cleaning.html" data-i18n="navDry">Dry Cleaning</a>
+    <a href="/distribution.html" data-i18n="navDistribution">Distribution</a>
     <a href="/home-cleaning.html" data-i18n="navHomeClean">Home Cleaning</a>
+    <a href="/logistics.html" data-i18n="navLogistics">Logistics</a>
+    <a href="/concierge-services.html" data-i18n="navConcierge">Concierge Services</a>
     <a href="/maintenance.html" data-i18n="navMaint">Maintenance</a>
     <a href="/electrical.html" data-i18n="navElec">Electrical</a>
     <a href="/plumbing.html" data-i18n="navPlumb">Plumbing</a>
@@ -663,8 +677,10 @@
     <!-- Hero -->
     <section class="hero" id="home">
       <div class="hero-slides">
-        <div class="hero-slide active" style="background-image:url('/images/service-dry-cleaning.jpg')"></div>
+        <div class="hero-slide active" style="background-image:url('/images/service-distribution.jpg')"></div>
         <div class="hero-slide" data-bg="/images/service-home-cleaning.jpg"></div>
+        <div class="hero-slide" data-bg="/images/service-logistics.jpg"></div>
+        <div class="hero-slide" data-bg="/images/service-concierge.jpg"></div>
         <div class="hero-slide" data-bg="/images/service-electrical.jpg"></div>
         <div class="hero-slide" data-bg="/images/service-plumbing.jpg"></div>
         <div class="hero-slide" data-bg="/images/service-decorating.jpg"></div>
@@ -675,18 +691,18 @@
       <div class="hero-content">
         <div class="container">
           <div class="hero-text">
-            <a class="hero-service-link" id="heroServiceText" href="/dry-cleaning.html">
-              <div class="hero-badge" id="heroBadge" data-i18n="heroBadge">Dry Cleaning</div>
+            <a class="hero-service-link" id="heroServiceText" href="/distribution.html">
+              <div class="hero-badge" id="heroBadge" data-i18n="heroBadge">Distribution</div>
               <h1 id="heroTitle" data-i18n="heroTitle">Home and Property Services in the Netherlands</h1>
-              <p id="heroDesc" data-i18n="heroDesc">Dry cleaning, laundry and garment care options include washing, pressing and alterations.</p>
+              <p id="heroDesc" data-i18n="heroDesc">Distribution coordination for homes and businesses, including order handling, stock coordination and delivery planning.</p>
             </a>
             <div class="hero-btns">
               <button class="btn-white" onclick="document.getElementById('services').scrollIntoView({behavior:'smooth'})" data-i18n="findOutMore">Find Out More</button>
               <button class="btn-outline" onclick="openQuote()" data-i18n="getQuote">Get a Free Quote</button>
             </div>
           </div>
-          <a class="hero-image-link" id="heroServiceImage" href="/dry-cleaning.html" aria-label="View dry cleaning services">
-            <img class="hero-image" src="/images/cleannova-home-interior.jpg" alt="A bright, modern European home interior" width="720" height="520">
+          <a class="hero-image-link" id="heroServiceImage" href="/distribution.html" aria-label="View distribution services">
+            <img class="hero-image" id="heroServiceImageContent" src="/images/service-distribution.jpg" alt="Distribution and delivery coordination" width="720" height="520">
           </a>
         </div>
       </div>
@@ -698,7 +714,7 @@
       <div class="container">
         <div class="stats-grid">
           <div class="stat-item">
-            <div class="stat-num">6</div>
+            <div class="stat-num">8</div>
             <div class="stat-label" data-i18n="statYears">Service categories</div>
           </div>
           <div class="stat-item">
@@ -724,17 +740,17 @@
           <div class="about-img">
             <a href="/#about" aria-label="About Cleannova"><img src="/images/cleannova-home-interior.jpg" alt="Well-maintained home interior" loading="lazy" width="560" height="380"></a>
             <div class="about-badge">
-              <span>6</span>
+              <span>8</span>
               <small data-i18n="servicesBadge">SERVICES</small>
             </div>
           </div>
           <div>
             <div class="section-label" data-i18n="aboutLabel">About Cleannova</div>
             <h2 class="section-title" data-i18n="aboutTitle">Home and Property Services in the Netherlands</h2>
-            <p data-i18n="aboutP1">Cleannova lists six services for homes and businesses: dry cleaning, home cleaning, maintenance, electrical work, plumbing and decorating.</p>
+            <p data-i18n="aboutP1">Cleannova offers eight services for homes and businesses: distribution, home cleaning, logistics, concierge services, maintenance, electrical work, plumbing and decorating.</p>
             <p style="margin-top:12px" data-i18n="aboutP2">Choose a service and use the quote form to describe the work you need.</p>
             <ul class="check-list">
-              <li data-i18n="check1">Six listed home and property services</li>
+              <li data-i18n="check1">Eight listed home and property services</li>
               <li data-i18n="check2">Services for homes and businesses</li>
               <li data-i18n="check3">Quote requests submitted through the website</li>
               <li data-i18n="check4">English and Dutch site content</li>
@@ -749,21 +765,21 @@
     <section class="services" id="services">
       <div class="container">
         <div class="section-label" data-i18n="servicesLabel">Our Services</div>
-        <h2 class="section-title" data-i18n="servicesTitle">Six Specialist Divisions</h2>
-        <p class="section-desc" data-i18n="servicesDesc">Explore dry cleaning, home cleaning, maintenance, electrical, plumbing and decorating services for the Netherlands.</p>
+        <h2 class="section-title" data-i18n="servicesTitle">Eight Home and Property Services</h2>
+        <p class="section-desc" data-i18n="servicesDesc">Explore distribution, home cleaning, logistics, concierge services, maintenance, electrical, plumbing and decorating for the Netherlands.</p>
 
         <div class="services-grid">
-          <article class="service-card" id="svc-dry">
-            <a class="service-card-link" href="/dry-cleaning.html">
-              <img src="/images/service-dry-cleaning.jpg" alt="Professional dry cleaning service" loading="lazy" width="400" height="200">
+          <article class="service-card" id="svc-distribution">
+            <a class="service-card-link" href="/distribution.html">
+              <img src="/images/service-distribution.jpg" alt="Distribution and delivery coordination" loading="lazy" width="400" height="200">
               <div class="service-card-body">
-                <span class="service-tag" data-i18n="tagDry">Dry Cleaning</span>
-                <h3 data-i18n="svcDryTitle">Dry Cleaning</h3>
-                <p data-i18n="svcDryDesc">Dry cleaning, laundry, ironing, alterations and garment care for formalwear, leather and suede.</p>
+                <span class="service-tag" data-i18n="tagDistribution">Distribution</span>
+                <h3 data-i18n="svcDistributionTitle">Distribution Services</h3>
+                <p data-i18n="svcDistributionDesc">Order handling, stock coordination and delivery planning for homes and businesses.</p>
                 <span class="service-link" data-i18n="findOutMoreLink">FIND OUT MORE →</span>
               </div>
             </a>
-            <button class="service-quick-button" type="button" data-service="dry" onclick="openServicePreview(this)" aria-haspopup="dialog" data-i18n="quickView">Quick view</button>
+            <button class="service-quick-button" type="button" data-service="distribution" onclick="openServicePreview(this)" aria-haspopup="dialog" data-i18n="quickView">Quick view</button>
           </article>
           <article class="service-card" id="svc-home">
             <a class="service-card-link" href="/home-cleaning.html">
@@ -776,6 +792,30 @@
               </div>
             </a>
             <button class="service-quick-button" type="button" data-service="home" onclick="openServicePreview(this)" aria-haspopup="dialog" data-i18n="quickView">Quick view</button>
+          </article>
+          <article class="service-card" id="svc-logistics">
+            <a class="service-card-link" href="/logistics.html">
+              <img src="/images/service-logistics.jpg" alt="Property and business logistics coordination" loading="lazy" width="400" height="200">
+              <div class="service-card-body">
+                <span class="service-tag" data-i18n="tagLogistics">Logistics</span>
+                <h3 data-i18n="svcLogisticsTitle">Logistics Services</h3>
+                <p data-i18n="svcLogisticsDesc">Local transport, collection, inventory handling and logistics coordination for properties and businesses.</p>
+                <span class="service-link" data-i18n="findOutMoreLink">FIND OUT MORE →</span>
+              </div>
+            </a>
+            <button class="service-quick-button" type="button" data-service="logistics" onclick="openServicePreview(this)" aria-haspopup="dialog" data-i18n="quickView">Quick view</button>
+          </article>
+          <article class="service-card" id="svc-concierge">
+            <a class="service-card-link" href="/concierge-services.html">
+              <img src="/images/service-concierge.jpg" alt="Concierge services for homes and properties" loading="lazy" width="400" height="200">
+              <div class="service-card-body">
+                <span class="service-tag" data-i18n="tagConcierge">Concierge Services</span>
+                <h3 data-i18n="svcConciergeTitle">Concierge Services</h3>
+                <p data-i18n="svcConciergeDesc">Property visits, key holding and practical coordination for residents, guests and owners.</p>
+                <span class="service-link" data-i18n="findOutMoreLink">FIND OUT MORE →</span>
+              </div>
+            </a>
+            <button class="service-quick-button" type="button" data-service="concierge" onclick="openServicePreview(this)" aria-haspopup="dialog" data-i18n="quickView">Quick view</button>
           </article>
           <article class="service-card" id="svc-maint">
             <a class="service-card-link" href="/maintenance.html">
@@ -924,16 +964,18 @@
           <a href="/#home" aria-label="Cleannova home"><img class="footer-illustration" src="/images/cleannova-home-interior.jpg" alt="A bright, well-kept home interior" width="320" height="160" loading="lazy"></a>
         </div>
         <div class="footer-col">
-          <h4 data-i18n="footerServices">Services</h4>
-          <a href="/dry-cleaning.html" data-i18n="navDry">Dry Cleaning</a>
+          <h3 data-i18n="footerServices">Services</h3>
+          <a href="/distribution.html" data-i18n="navDistribution">Distribution</a>
           <a href="/home-cleaning.html" data-i18n="navHomeClean">Home Cleaning</a>
+          <a href="/logistics.html" data-i18n="navLogistics">Logistics</a>
+          <a href="/concierge-services.html" data-i18n="navConcierge">Concierge Services</a>
           <a href="/maintenance.html" data-i18n="navMaint">Maintenance</a>
           <a href="/electrical.html" data-i18n="navElec">Electrical</a>
           <a href="/plumbing.html" data-i18n="navPlumb">Plumbing</a>
           <a href="/decorating.html" data-i18n="navDeco">Decorating</a>
         </div>
         <div class="footer-col">
-          <h4 data-i18n="footerCompany">Company</h4>
+          <h3 data-i18n="footerCompany">Company</h3>
           <a href="#about" onclick="showHome()" data-i18n="footerAbout">About Us</a>
           <a href="#contact" onclick="showHome(); openQuote()" data-i18n="footerContact">Contact Us</a>
           <a href="#privacy" onclick="showPage('privacy')" data-i18n="footerPrivacy">Privacy Policy</a>
@@ -941,7 +983,7 @@
           <a href="#terms" onclick="showPage('terms')" data-i18n="footerTerms">Terms &amp; Conditions</a>
         </div>
         <div class="footer-col">
-          <h4 data-i18n="footerContact">Contact</h4>
+          <h3 data-i18n="footerContact">Contact</h3>
           <a href="mailto:info@cleannova.com">info@cleannova.com</a>
         </div>
       </div>
@@ -996,8 +1038,10 @@
             <label data-i18n="labelService">Service *</label>
             <select name="service" required>
               <option value="" data-i18n="selectService">Select a service…</option>
-              <option value="dry" data-i18n="navDry">Dry Cleaning</option>
+              <option value="distribution" data-i18n="navDistribution">Distribution</option>
               <option value="home" data-i18n="navHomeClean">Home Cleaning</option>
+              <option value="logistics" data-i18n="navLogistics">Logistics</option>
+              <option value="concierge" data-i18n="navConcierge">Concierge Services</option>
               <option value="maint" data-i18n="navMaint">Maintenance</option>
               <option value="elec" data-i18n="navElec">Electrical</option>
               <option value="plumb" data-i18n="navPlumb">Plumbing</option>
@@ -1033,35 +1077,39 @@
       en: {
         topBar: "Home and property services in the Netherlands",
         navHome: "Home", navAbout: "About", navServices: "Services", navWhy: "Why Us", navContact: "Contact",
-        navDry: "Dry Cleaning", navHomeClean: "Home Cleaning", navMaint: "Maintenance",
+        navDistribution: "Distribution", navHomeClean: "Home Cleaning", navLogistics: "Logistics",
+        navConcierge: "Concierge Services", navMaint: "Maintenance",
         navElec: "Electrical", navPlumb: "Plumbing", navDeco: "Decorating",
         freeQuote: "FREE QUOTE",
-        heroBadge: "Dry Cleaning",
+        heroBadge: "Distribution",
         heroTitle: "Home and Property Services in the Netherlands",
-        heroDesc: "Dry cleaning, laundry and garment care options include washing, pressing and alterations.",
+        heroDesc: "Distribution coordination for homes and businesses, including order handling, stock coordination and delivery planning.",
         findOutMore: "Find Out More", getQuote: "Get a Free Quote",
         statYears: "Service categories", statDivisions: "Customer types",
         statProjects: "Site languages", statEmergency: "Quote request form",
         aboutLabel: "About Cleannova",
         aboutTitle: "Home and Property Services in the Netherlands",
-        aboutP1: "Cleannova lists six services for homes and businesses: dry cleaning, home cleaning, maintenance, electrical work, plumbing and decorating.",
+        aboutP1: "Cleannova offers eight services for homes and businesses: distribution, home cleaning, logistics, concierge services, maintenance, electrical work, plumbing and decorating.",
         aboutP2: "Choose a service and use the quote form to describe the work you need.",
-        check1: "Six listed home and property services",
+        check1: "Eight listed home and property services",
         check2: "Services for homes and businesses",
         check3: "Quote requests submitted through the website",
         check4: "English and Dutch site content",
         check5: "Service details are available on individual pages",
         servicesBadge: "SERVICES",
-        servicesLabel: "Our Services", servicesTitle: "Six Home and Property Services",
-        servicesDesc: "Explore dry cleaning, home cleaning, maintenance, electrical, plumbing and decorating services for the Netherlands.",
+        servicesLabel: "Our Services", servicesTitle: "Eight Home and Property Services",
+        servicesDesc: "Explore distribution, home cleaning, logistics, concierge services, maintenance, electrical, plumbing and decorating for the Netherlands.",
         whyLabel: "How it works", whyTitle: "Choose a service and send an enquiry.",
         whyDesc: "Select the service you need, describe the work and submit a quote request through the website.",
         whyLocal: "Choose a service", whyTeam: "Describe the work", whyFlexible: "Send your request", whyQuality: "Review the service details",
-        tagDry: "Dry Cleaning", tagHome: "Home Cleaning Services", tagMaint: "Maintenance",
+        tagDistribution: "Distribution", tagHome: "Home Cleaning Services",
+        tagLogistics: "Logistics", tagConcierge: "Concierge Services", tagMaint: "Maintenance",
         tagElec: "Electrical", tagPlumb: "Plumbing", tagDeco: "Decorating",
         quickView: "Quick view", viewService: "View service", servicePreviewClose: "Close service details",
-        svcDryTitle: "Dry Cleaning", svcDryDesc: "Dry cleaning, laundry, ironing, alterations and garment care for formalwear, leather and suede.",
+        svcDistributionTitle: "Distribution Services", svcDistributionDesc: "Order handling, stock coordination and delivery planning for homes and businesses.",
         svcHomeTitle: "Home Cleaning Services", svcHomeDesc: "Home and commercial cleaning options include regular, deep, move-out, carpet, upholstery and window cleaning.",
+        svcLogisticsTitle: "Logistics Services", svcLogisticsDesc: "Local transport, collection, inventory handling and logistics coordination for properties and businesses.",
+        svcConciergeTitle: "Concierge Services", svcConciergeDesc: "Property visits, key holding and practical coordination for residents, guests and owners.",
         svcMaintTitle: "Property Maintenance", svcMaintDesc: "Planned property maintenance and repairs for residential and commercial buildings, including roofing and guttering.",
         svcElecTitle: "Electrical Services", svcElecDesc: "Electrical installation, rewiring, inspections, lighting and EV charger installation for homes and businesses.",
         svcPlumbTitle: "Plumbing Services", svcPlumbDesc: "Plumbing and heating options include bathroom installations, boiler work, leak repairs, central heating and blocked drains.",
@@ -1106,35 +1154,39 @@
       nl: {
         topBar: "Diensten voor huis en vastgoed in Nederland",
         navHome: "Home", navAbout: "Over ons", navServices: "Diensten", navWhy: "Waarom wij", navContact: "Contact",
-        navDry: "Stomerij", navHomeClean: "Reiniging", navMaint: "Onderhoud",
+        navDistribution: "Distributie", navHomeClean: "Schoonmaak", navLogistics: "Logistiek",
+        navConcierge: "Conciërgediensten", navMaint: "Onderhoud",
         navElec: "Elektriciteit", navPlumb: "Loodgieterij", navDeco: "Schilderen",
         freeQuote: "OFFERTE",
-        heroBadge: "Stomerij",
+        heroBadge: "Distributie",
         heroTitle: "Diensten voor huis en vastgoed in Nederland",
-        heroDesc: "Stomerij, wasserij en kledingverzorging, met wassen en vouwen, strijken en aanpassingen.",
+        heroDesc: "Distributiecoördinatie voor woningen en bedrijven, inclusief orderverwerking, voorraadcoördinatie en bezorgplanning.",
         findOutMore: "Meer Informatie", getQuote: "Gratis Offerte",
         statYears: "Dienstcategorieën", statDivisions: "Klantgroepen",
         statProjects: "Talen op de website", statEmergency: "Offerteformulier",
         aboutLabel: "Over Cleannova",
         aboutTitle: "Diensten voor huis en vastgoed in Nederland",
-        aboutP1: "Cleannova vermeldt zes diensten voor woningen en bedrijven: stomerij, schoonmaak, onderhoud, elektrische werkzaamheden, loodgieterswerk en schilderwerk.",
+        aboutP1: "Cleannova biedt acht diensten voor woningen en bedrijven: distributie, schoonmaak, logistiek, conciërgediensten, onderhoud, elektrische werkzaamheden, loodgieterswerk en schilderwerk.",
         aboutP2: "Kies een dienst en gebruik het offerteformulier om het gewenste werk te beschrijven.",
-        check1: "Zes vermelde diensten voor huis en vastgoed",
+        check1: "Acht vermelde diensten voor huis en vastgoed",
         check2: "Diensten voor woningen en bedrijven",
         check3: "Offerteaanvragen via de website",
         check4: "Website-inhoud in het Engels en Nederlands",
         check5: "Bekijk de afzonderlijke pagina's voor dienstinformatie",
         servicesBadge: "DIENSTEN",
-        servicesLabel: "Onze diensten", servicesTitle: "Zes diensten voor huis en vastgoed",
-        servicesDesc: "Bekijk de diensten voor stomerij, schoonmaak, onderhoud, elektriciteit, loodgieterswerk en schilderwerk in Nederland.",
+        servicesLabel: "Onze diensten", servicesTitle: "Acht diensten voor huis en vastgoed",
+        servicesDesc: "Bekijk distributie, schoonmaak, logistiek, conciërgediensten, onderhoud, elektriciteit, loodgieterswerk en schilderwerk in Nederland.",
         whyLabel: "Zo werkt het", whyTitle: "Kies een dienst en stuur een aanvraag.",
         whyDesc: "Selecteer de gewenste dienst, beschrijf het werk en verstuur uw offerteaanvraag via de website.",
         whyLocal: "Kies een dienst", whyTeam: "Beschrijf het werk", whyFlexible: "Verstuur uw aanvraag", whyQuality: "Bekijk de dienstinformatie",
-        tagDry: "Stomerij", tagHome: "Schoonmaak", tagMaint: "Onderhoud",
+        tagDistribution: "Distributie", tagHome: "Schoonmaak",
+        tagLogistics: "Logistiek", tagConcierge: "Conciërgediensten", tagMaint: "Onderhoud",
         tagElec: "Elektriciteit", tagPlumb: "Loodgieterij", tagDeco: "Schilderen",
         quickView: "Bekijk details", viewService: "Bekijk dienst", servicePreviewClose: "Sluit dienstdetails",
-        svcDryTitle: "Stomerij", svcDryDesc: "Stomerij, wasserij, strijken, aanpassingen en kledingverzorging voor formele kleding, leer en suède.",
+        svcDistributionTitle: "Distributiediensten", svcDistributionDesc: "Orderverwerking, voorraadcoördinatie en bezorgplanning voor woningen en bedrijven.",
         svcHomeTitle: "Schoonmaakdiensten", svcHomeDesc: "Schoonmaak voor woningen en bedrijven, met opties voor regulier en grondig schoonmaken, opleveringsschoonmaak, tapijt, meubels en ramen.",
+        svcLogisticsTitle: "Logistieke diensten", svcLogisticsDesc: "Lokaal vervoer, ophalen, voorraadbeheer en logistieke coördinatie voor vastgoed en bedrijven.",
+        svcConciergeTitle: "Conciërgediensten", svcConciergeDesc: "Vastgoedbezoeken, sleutelbeheer en praktische coördinatie voor bewoners, gasten en eigenaren.",
         svcMaintTitle: "Vastgoedonderhoud", svcMaintDesc: "Gepland onderhoud en reparaties voor woningen en bedrijfspanden, waaronder dakwerk en dakgoten.",
         svcElecTitle: "Elektrische diensten", svcElecDesc: "Elektrische installatie, herbedrading, inspecties, verlichting en laadpaalinstallatie voor woningen en bedrijven.",
         svcPlumbTitle: "Loodgietersdiensten", svcPlumbDesc: "Loodgieters- en verwarmingswerk, zoals badkamerinstallaties, ketelwerk, lekreparaties, centrale verwarming en verstopte afvoeren.",
@@ -1207,12 +1259,14 @@
 
     // ===== Hero Slider =====
     const heroData = [
-      { badge: {en:'Dry Cleaning', nl:'Stomerij'}, title: {en:'Home and Property Services in the Netherlands', nl:'Diensten voor huis en vastgoed in Nederland'}, desc: {en:'Dry cleaning, laundry and garment care options include washing, pressing and alterations.', nl:'Stomerij, wasserij en kledingverzorging, met wassen en vouwen, strijken en aanpassingen.'}, href:'/dry-cleaning.html' },
-      { badge: {en:'Home Cleaning', nl:'Schoonmaak'}, title: {en:'Home and Property Services in the Netherlands', nl:'Diensten voor huis en vastgoed in Nederland'}, desc: {en:'Home and commercial cleaning options include regular, deep, move-out, carpet, upholstery and window cleaning.', nl:'Schoonmaak voor woningen en bedrijven, met opties voor regulier en grondig schoonmaken, opleveringsschoonmaak, tapijt, meubels en ramen.'}, href:'/home-cleaning.html' },
-      { badge: {en:'Electrical', nl:'Elektrische diensten'}, title: {en:'Home and Property Services in the Netherlands', nl:'Diensten voor huis en vastgoed in Nederland'}, desc: {en:'Electrical installation, rewiring, inspections, lighting and EV charger installation for homes and businesses.', nl:'Elektrische installatie, herbedrading, inspecties, verlichting en laadpaalinstallatie voor woningen en bedrijven.'}, href:'/electrical.html' },
-      { badge: {en:'Plumbing', nl:'Loodgieterswerk'}, title: {en:'Home and Property Services in the Netherlands', nl:'Diensten voor huis en vastgoed in Nederland'}, desc: {en:'Bathroom installations, boiler work, leak repairs, central heating and blocked drains.', nl:'Badkamerinstallaties, ketelwerk, lekreparaties, centrale verwarming en verstopte afvoeren.'}, href:'/plumbing.html' },
-      { badge: {en:'Decorating', nl:'Schilderwerk'}, title: {en:'Home and Property Services in the Netherlands', nl:'Diensten voor huis en vastgoed in Nederland'}, desc: {en:'Interior and exterior painting, plastering, tiling, flooring and carpentry options.', nl:'Binnen- en buitenschilderwerk, stucwerk, tegels, vloeren en timmerwerk.'}, href:'/decorating.html' },
-      { badge: {en:'Maintenance', nl:'Onderhoud'}, title: {en:'Home and Property Services in the Netherlands', nl:'Diensten voor huis en vastgoed in Nederland'}, desc: {en:'Planned property maintenance and repairs for residential and commercial buildings, including roofing and guttering.', nl:'Gepland onderhoud en reparaties voor woningen en bedrijfspanden, waaronder dakwerk en dakgoten.'}, href:'/maintenance.html' }
+      { badge: {en:'Distribution', nl:'Distributie'}, title: {en:'Distribution Services in the Netherlands', nl:'Distributiediensten in Nederland'}, desc: {en:'Distribution coordination for homes and businesses, including order handling, stock coordination and delivery planning.', nl:'Distributiecoördinatie voor woningen en bedrijven, inclusief orderverwerking, voorraadcoördinatie en bezorgplanning.'}, href:'/distribution.html', image:'/images/service-distribution.jpg', imageAlt:'Distribution and delivery coordination' },
+      { badge: {en:'Home Cleaning', nl:'Schoonmaak'}, title: {en:'Home Cleaning Services in the Netherlands', nl:'Schoonmaakdiensten in Nederland'}, desc: {en:'Home and commercial cleaning options include regular, deep, move-out, carpet, upholstery and window cleaning.', nl:'Schoonmaak voor woningen en bedrijven, met opties voor regulier en grondig schoonmaken, opleveringsschoonmaak, tapijt, meubels en ramen.'}, href:'/home-cleaning.html', image:'/images/service-home-cleaning.jpg', imageAlt:'Professional home cleaning service' },
+      { badge: {en:'Logistics', nl:'Logistiek'}, title: {en:'Logistics Services in the Netherlands', nl:'Logistieke diensten in Nederland'}, desc: {en:'Local transport, collection, inventory handling and logistics coordination for properties and businesses.', nl:'Lokaal vervoer, ophalen, voorraadbeheer en logistieke coördinatie voor vastgoed en bedrijven.'}, href:'/logistics.html', image:'/images/service-logistics.jpg', imageAlt:'Property and business logistics coordination' },
+      { badge: {en:'Concierge Services', nl:'Conciërgediensten'}, title: {en:'Concierge Services in the Netherlands', nl:'Conciërgediensten in Nederland'}, desc: {en:'Property visits, key holding and practical coordination for residents, guests and owners.', nl:'Vastgoedbezoeken, sleutelbeheer en praktische coördinatie voor bewoners, gasten en eigenaren.'}, href:'/concierge-services.html', image:'/images/service-concierge.jpg', imageAlt:'Concierge services for homes and properties' },
+      { badge: {en:'Electrical', nl:'Elektrische diensten'}, title: {en:'Electrical Services in the Netherlands', nl:'Elektrische diensten in Nederland'}, desc: {en:'Electrical installation, rewiring, inspections, lighting and EV charger installation for homes and businesses.', nl:'Elektrische installatie, herbedrading, inspecties, verlichting en laadpaalinstallatie voor woningen en bedrijven.'}, href:'/electrical.html', image:'/images/service-electrical.jpg', imageAlt:'Professional electrical services' },
+      { badge: {en:'Plumbing', nl:'Loodgieterswerk'}, title: {en:'Plumbing Services in the Netherlands', nl:'Loodgieterswerk in Nederland'}, desc: {en:'Bathroom installations, boiler work, leak repairs, central heating and blocked drains.', nl:'Badkamerinstallaties, ketelwerk, lekreparaties, centrale verwarming en verstopte afvoeren.'}, href:'/plumbing.html', image:'/images/service-plumbing.jpg', imageAlt:'Professional plumbing services' },
+      { badge: {en:'Decorating', nl:'Schilderwerk'}, title: {en:'Painting & Decorating in the Netherlands', nl:'Schilder- en behangwerk in Nederland'}, desc: {en:'Interior and exterior painting, plastering, tiling, flooring and carpentry options.', nl:'Binnen- en buitenschilderwerk, stucwerk, tegels, vloeren en timmerwerk.'}, href:'/decorating.html', image:'/images/service-decorating.jpg', imageAlt:'Painting and decorating work' },
+      { badge: {en:'Maintenance', nl:'Onderhoud'}, title: {en:'Property Maintenance in the Netherlands', nl:'Vastgoedonderhoud in Nederland'}, desc: {en:'Planned property maintenance and repairs for residential and commercial buildings, including roofing and guttering.', nl:'Gepland onderhoud en reparaties voor woningen en bedrijfspanden, waaronder dakwerk en dakgoten.'}, href:'/maintenance.html', image:'/images/service-maintenance.jpg', imageAlt:'Property maintenance work' }
     ];
     let currentSlide = 0;
     let slideTimer;
@@ -1225,6 +1279,9 @@
       document.getElementById('heroServiceText').href = d.href;
       const imageLink = document.getElementById('heroServiceImage');
       imageLink.href = d.href;
+      const image = document.getElementById('heroServiceImageContent');
+      image.src = d.image;
+      image.alt = d.imageAlt;
       imageLink.setAttribute('aria-label', 'View ' + d.badge[currentLang] + ' services');
     }
 

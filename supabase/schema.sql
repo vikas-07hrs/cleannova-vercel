@@ -9,13 +9,19 @@ CREATE TABLE IF NOT EXISTS public.quotes (
   name          TEXT NOT NULL,
   email         TEXT NOT NULL,
   phone         TEXT,
-  service       TEXT NOT NULL CHECK (service IN ('dry','home','maint','elec','plumb','deco')),
+  service       TEXT NOT NULL CHECK (service IN ('distribution','home','logistics','concierge','maint','elec','plumb','deco')),
   message       TEXT,
   lang          TEXT DEFAULT 'en' CHECK (lang IN ('en','nl')),
   status        TEXT DEFAULT 'new' CHECK (status IN ('new','contacted','quoted','closed','spam')),
   created_at    TIMESTAMPTZ DEFAULT NOW(),
   updated_at    TIMESTAMPTZ DEFAULT NOW()
 );
+
+-- Keep historical quote records valid while allowing all current services.
+ALTER TABLE public.quotes DROP CONSTRAINT IF EXISTS quotes_service_check;
+ALTER TABLE public.quotes
+  ADD CONSTRAINT quotes_service_check
+  CHECK (service IN ('distribution','home','logistics','concierge','maint','elec','plumb','deco','dry'));
 
 -- Index for faster listing
 CREATE INDEX IF NOT EXISTS idx_quotes_created_at ON public.quotes (created_at DESC);

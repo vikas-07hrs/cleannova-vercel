@@ -50,8 +50,10 @@ Without Supabase keys the app runs in **demo mode** (quotes stored in memory).
 │   └── index.js          ← Express app (Vercel serverless)
 ├── public/
 │   ├── index.html        ← Home
-│   ├── dry-cleaning.html
+│   ├── distribution.html
 │   ├── home-cleaning.html
+│   ├── logistics.html
+│   ├── concierge-services.html
 │   ├── maintenance.html
 │   ├── electrical.html
 │   ├── plumbing.html

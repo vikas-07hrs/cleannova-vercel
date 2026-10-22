@@ -102,7 +102,16 @@ async function handleQuote(body) {
   if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
     return { status: 400, error: "Valid email is required." };
   }
-  const allowed = ["dry", "home", "maint", "elec", "plumb", "deco"];
+  const allowed = [
+    "distribution",
+    "home",
+    "logistics",
+    "concierge",
+    "maint",
+    "elec",
+    "plumb",
+    "deco",
+  ];
   if (!service || !allowed.includes(service)) {
     return { status: 400, error: "Valid service is required." };
   }
