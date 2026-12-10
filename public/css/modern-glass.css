@@ -1047,3 +1047,24 @@ body footer .footer-bottom a{color:var(--ui-light) !important}
 body .btn-white{color:var(--ui-ink) !important}
 body .page-hero .btn-white{color:var(--ui-ink) !important}
 body .page-hero .badge{font-size:var(--ui-size-label) !important;text-transform:none !important}
+
+@media (max-width:1510px){
+  header nav{display:none !important}
+  header .mobile-home{display:none !important}
+  header .menu-toggle{display:flex !important;align-items:center;justify-content:center}
+  .mobile-nav,.mobile-overlay{display:block !important}
+}
+
+footer{padding:40px 0 16px !important}
+footer .footer-grid{gap:24px !important;margin-bottom:22px !important}
+footer .footer-brand .logo{margin-bottom:8px !important}
+footer .footer-brand p{margin:8px 0 10px !important}
+footer .footer-illustration{width:min(100%,260px) !important;aspect-ratio:2/1 !important;margin-top:10px !important}
+footer .footer-col a{min-height:30px !important;margin:0 !important;padding:2px 0 !important;line-height:1.4 !important}
+footer .footer-bottom{margin-top:0 !important;padding-top:12px !important;gap:8px !important}
+
+@media(max-width:640px){
+  footer .footer-grid{grid-template-columns:repeat(2,minmax(0,1fr)) !important;gap:14px 12px !important}
+  footer .footer-grid>:first-child,footer .footer-grid>:last-child{grid-column:1/-1}
+  footer .footer-col a{min-height:36px !important}
+}

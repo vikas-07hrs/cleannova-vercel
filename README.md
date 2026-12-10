@@ -1,4 +1,4 @@
-# Cleannova – Vercel Ready
+# Holland Diensten – Vercel Ready
 
 Property & Home Services website with Express API + multi-page frontend.
 
@@ -80,4 +80,4 @@ Without Supabase keys the app runs in **demo mode** (quotes stored in memory).
 
 ---
 
-© 2026 Cleannova · Design by [Rakpal.com](https://rakpal.com)
+© 2026 Holland Diensten · Design by [Rakpal.com](https://rakpal.com)

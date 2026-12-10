@@ -1,5 +1,5 @@
 /**
- * Cleannova API – Vercel serverless entry
+ * Holland Diensten API – Vercel serverless entry
  */
 const path = require("path");
 const express = require("express");
@@ -49,7 +49,7 @@ const quoteLimiter = rateLimit
 app.get("/api/health", (_req, res) => {
   res.json({
     status: "ok",
-    service: "cleannova-api",
+    service: "holland-diensten-api",
     db: supabase ? "supabase" : "demo-memory",
     time: new Date().toISOString(),
   });
@@ -161,7 +161,7 @@ module.exports = app;
 if (require.main === module) {
   const PORT = process.env.PORT || 3000;
   app.listen(PORT, () => {
-    console.log("\n🚀 Cleannova running at http://localhost:" + PORT);
+    console.log("\n🚀 Holland Diensten running at http://localhost:" + PORT);
     console.log(
       "   DB mode: " + (supabase ? "Supabase" : "Demo (in-memory)") + "\n",
     );

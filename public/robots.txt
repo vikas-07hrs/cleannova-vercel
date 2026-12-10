@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://cleannova-vercel.vercel.app/sitemap.xml
+Sitemap: https://www.hollanddiensten.nl/sitemap.xml

@@ -1,5 +1,5 @@
 -- ============================================================
--- Cleannova – Supabase Schema
+-- Holland Diensten – Supabase Schema
 -- Run this in Supabase SQL Editor (Dashboard → SQL → New query)
 -- ============================================================
 
