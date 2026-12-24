@@ -1,0 +1,26 @@
+/* Holland Diensten: visual link to the Hari Earth group (#087CC1) */
+:root{--primary:#087CC1!important;--primary-dark:#065F95!important;--dark:#08283F!important;--dark-soft:#0D3A58!important;--blue:#087CC1;--aqua:#087CC1;--bg:#F5F8FA!important;--text:#1F3445!important;--radius:6px!important;--shadow:0 10px 30px rgba(8,40,63,.08)!important}
+body{background:#fff!important;font-family:Manrope,system-ui,sans-serif!important}
+body::before{display:none}
+h1,h2,h3{font-family:Manrope,system-ui,sans-serif!important;letter-spacing:-.02em}
+.top-bar{background:var(--dark)!important}
+header{background:#fff!important;border-bottom:1px solid #DCE5EC!important;box-shadow:none!important}
+button,.btn,.btn-white,.btn-outline{border-radius:6px!important}
+.btn-white{background:#087CC1!important;color:#fff!important;border-color:#087CC1!important}
+.hero-content h1{max-width:18ch;text-wrap:balance}
+.hari-group{background:var(--dark);color:#fff;padding:80px 0}
+.hari-group h2{color:#fff;font-size:clamp(1.6rem,3.5vw,2.4rem);margin-bottom:16px}
+.hari-group p{max-width:62ch;color:#D5E3ED;margin-bottom:28px}
+.hari-group a{display:inline-block;background:#087CC1;color:#fff;padding:13px 24px;border-radius:6px;font-weight:700}
+.hari-line{text-align:center;padding:16px 24px;font-size:14px}
+.hari-line a{text-decoration:underline}
+a:focus-visible,button:focus-visible{outline:3px solid #58B7EC;outline-offset:2px}
+.btn-accept,header [onclick*="openQuote"]{background:#087CC1!important;border-color:#087CC1!important;color:#fff!important}
+#extra section{padding:72px 0}#extra section:nth-child(even){background:#F5F8FA}#extra h2{margin-bottom:24px}
+.x-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:20px}
+.x-grid>*{border-top:3px solid #087CC1;padding:16px 0}ol.x-grid{list-style-position:inside}#extra ul{padding-left:20px}
+.x-filters{display:flex;flex-wrap:wrap;gap:8px}.x-filters button{padding:10px 16px;border:1px solid #087CC1;background:#fff;color:#08283F}.x-filters [aria-pressed=true]{background:#087CC1;color:#fff}
+.x-empty{padding:32px;border:1px dashed #9DB6C8;margin-top:20px}
+.x-form{display:grid;gap:14px;max-width:640px;margin-top:24px}.x-form label{display:grid;gap:4px;font-weight:600}.x-form input,.x-form textarea{padding:12px;border:1px solid #BCCBD7;border-radius:6px;font:inherit;width:100%}
+.x-form .x-check{display:flex;gap:8px;font-weight:400}.x-check input{width:auto}.x-form button{padding:14px;background:#087CC1;color:#fff}.x-hp{position:absolute;left:-9999px}
+#extra h2,.hari-group h2{line-height:1.2!important;font-size:clamp(1.6rem,4vw,2.4rem)!important}
