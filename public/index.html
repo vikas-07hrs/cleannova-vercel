@@ -69,7 +69,7 @@
 
     /* Header */
     header {
-      position: sticky; top: 0; z-index: 100;
+      position: sticky; top: 0;z-index: 100;
       background: var(--white);
       box-shadow: 0 1px 3px rgba(0,0,0,0.06);
     }
@@ -105,7 +105,7 @@
     .nav-dropdown {
       position: relative; display: inline-block;
       white-space: nowrap !important;
-      z-index: 50;
+z-index: 50;
     }
     .nav-dropdown > a { white-space: nowrap !important; display: inline-block; }
     .nav-dropdown > a::after { content: ' ▾'; font-size: 10px; }
@@ -115,7 +115,7 @@
       box-shadow: 0 8px 24px rgba(0,0,0,0.12); min-width: 220px;
       padding: 8px; opacity: 0; visibility: hidden;
       transform: translateY(6px); transition: 0.15s ease;
-      z-index: 999;
+z-index: 999;
       pointer-events: none;
       border: 1px solid var(--border);
     }
@@ -201,7 +201,7 @@
       background: linear-gradient(90deg, rgba(15,23,42,0.75) 0%, rgba(15,23,42,0.4) 60%, rgba(15,23,42,0.2) 100%);
     }
     .hero-content {
-      position: relative; z-index: 2; height: 100%;
+      position: relative;z-index: 2; height: 100%;
       display: flex; align-items: center;
     }
     .hero-text { max-width: 620px; color: white; }
@@ -224,7 +224,7 @@
     .hero-btns { display: flex; gap: 12px; flex-wrap: wrap; }
     .hero-nav {
       position: absolute; top: 50%; transform: translateY(-50%);
-      z-index: 3; width: 44px; height: 44px;
+z-index: 3; width: 44px; height: 44px;
       background: rgba(255,255,255,0.15); backdrop-filter: blur(4px);
       border: none; border-radius: 50%; color: white;
       font-size: 18px; display: flex; align-items: center; justify-content: center;
@@ -235,7 +235,7 @@
     .hero-nav.next { right: 20px; }
     .hero-dots {
       position: absolute; bottom: 100px; left: 50%;
-      transform: translateX(-50%); z-index: 3;
+      transform: translateX(-50%);z-index: 3;
       display: flex; gap: 8px;
     }
     .hero-dot {
@@ -249,7 +249,7 @@
       background: var(--dark);
       padding: 28px 0;
       margin-top: -60px;
-      position: relative; z-index: 5;
+      position: relative;z-index: 5;
     }
     .stats-grid {
       display: grid; grid-template-columns: repeat(4, 1fr);
@@ -383,7 +383,7 @@
       background: url('/images/home-interior.webp') center/cover;
       opacity: 0.15;
     }
-    .cta .container { position: relative; z-index: 1; }
+    .cta .container { position: relative;z-index: 1; }
     .cta h2 {
       font-size: clamp(28px, 4vw, 40px);
       font-weight: 800; margin-bottom: 24px;
@@ -428,7 +428,7 @@
     .cookie-banner {
       position: fixed; bottom: 0; left: 0; right: 0;
       background: var(--dark); color: white;
-      padding: 20px 24px; z-index: 1000;
+      padding: 20px 24px;z-index: 1000;
       display: none; box-shadow: 0 -4px 20px rgba(0,0,0,0.2);
     }
     .cookie-banner.show { display: block; }
@@ -454,7 +454,7 @@
     /* Contact modal */
     .modal-overlay {
       position: fixed; inset: 0; background: rgba(15,23,42,0.6);
-      z-index: 200; display: none; align-items: center; justify-content: center;
+z-index: 200; display: none; align-items: center; justify-content: center;
       padding: 20px; backdrop-filter: blur(4px);
     }
     .modal-overlay.show { display: flex; }
@@ -473,7 +473,7 @@
       background: var(--bg); font-size: 22px; color: var(--dark);
       width: 40px; height: 40px; border-radius: 50%;
       display: flex; align-items: center; justify-content: center;
-      border: 1px solid var(--border); z-index: 10;
+      border: 1px solid var(--border);z-index: 10;
       line-height: 1; font-weight: 400;
     }
     .modal-close:hover { background: #fee2e2; color: #dc2626; border-color: #fecaca; }
@@ -519,7 +519,7 @@
     /* Mobile nav drawer */
     .mobile-nav {
       position: fixed; top: 0; right: -300px; width: 280px; height: 100%;
-      background: white; z-index: 150; padding: 24px;
+      background: white;z-index: 150; padding: 24px;
       box-shadow: -4px 0 20px rgba(0,0,0,0.1);
       transition: right 0.3s ease; overflow-y: auto;
     }
@@ -530,7 +530,7 @@
     }
     .mobile-overlay {
       position: fixed; inset: 0; background: rgba(0,0,0,0.4);
-      z-index: 140; display: none;
+z-index: 140; display: none;
     }
     .mobile-overlay.show { display: block; }
 
@@ -1008,7 +1008,7 @@
             <textarea name="message" placeholder="Tell us about your requirements…"></textarea>
           </div>
           <div class="form-group"><label for="qCountry">Country / Land</label><input id="qCountry" name="country" required maxlength="80"></div>
-          <div class="form-group"><label for="qLang">Preferred language / Voorkeurstaal</label><select id="qLang" name="preferred"><option>English</option><option>Nederlands</option></select></div>
+          <div class="form-group"><label for="qLang">Preferred language</label><select id="qLang" name="preferred"><option>English</option><option>Dutch</option></select></div>
           <input name="website" class="x-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
           <div class="form-consent">
             <input type="checkbox" required id="consentCheck">
@@ -1112,130 +1112,100 @@
         termsH3: "Enquiries", termsP3: "For questions about a quote request or an existing enquiry, contact +31641298894."
       },
       nl: {
-        groupLink: "Bezoek Hari Earth",
-        groupText: "Holland Diensten is onderdeel van de Hari Earth Group en verbindt haar diensten in Nederland met de bredere bedrijvengroep.",
-        groupTitle: "Onderdeel van een bredere visie: Hari Earth Group",
-        topBar: "Diensten voor huis en vastgoed in Nederland",
-        navHome: "Home", navAbout: "Over ons", navServices: "Diensten", navWhy: "Waarom kiezen voor ons", navContact: "Contact",
-        navDistribution: "Distributie", navHomeClean: "Schoonmaak", navLogistics: "Logistiek",
-        navConcierge: "Conciërgediensten", navMaint: "Onderhoud",
-        navElec: "Elektriciteit", navPlumb: "Loodgieterij", navDeco: "Schilderen",
-        freeQuote: "OFFERTE",
-        heroBadge: "Distributie",
-        heroTitle: "Professionele vastgoed- en zakelijke diensten in heel Nederland",
-        heroDesc: "Praktische oplossingen voor woningen en bedrijven, van vastgoedonderhoud en schoonmaak tot logistiek, distributie en technische diensten.",
-        findOutMore: "Bekijk onze diensten", getQuote: "Gratis offerte aanvragen",
+        groupLink: "Visit Hari Earth",
+        groupText: "Holland Diensten operates as part of the Hari Earth Group, connecting its Netherlands service activities with the wider corporate group.",
+        groupTitle: "Part of a wider vision: Hari Earth Group",
+        topBar: "Home and property services in the Netherlands",
+        navHome: "Home", navAbout: "About Us", navServices: "Services", navWhy: "Why Choose Us", navContact: "Contact",
+        navDistribution: "Distribution", navHomeClean: "Home Cleaning", navLogistics: "Logistics",
+        navConcierge: "Concierge Services", navMaint: "Maintenance",
+        navElec: "Electrical", navPlumb: "Plumbing", navDeco: "Decorating",
+        freeQuote: "FREE QUOTE",
+        heroBadge: "Distribution",
+        heroTitle: "Professional Property & Business Services Across the Netherlands",
+        heroDesc: "Practical solutions for homes and businesses, from property maintenance and cleaning to logistics, distribution and technical services.",
+        findOutMore: "Explore Our Services", getQuote: "Request a Free Quote",
 
-        aboutLabel: "Over Holland Diensten",
-        aboutTitle: "Diensten voor huis en vastgoed in Nederland",
-        aboutP1: "Holland Diensten biedt acht diensten voor woningen en bedrijven: distributie, schoonmaak, logistiek, conciërgediensten, onderhoud, elektrische werkzaamheden, loodgieterswerk en schilderwerk.",
-        aboutP2: "Kies een dienst en gebruik het offerteformulier om het gewenste werk te beschrijven.",
-        check1: "Acht vermelde diensten voor huis en vastgoed",
-        check2: "Diensten voor woningen en bedrijven",
-        check3: "Offerteaanvragen via de website",
-        check4: "Website-inhoud in het Engels en Nederlands",
-        check5: "Bekijk de afzonderlijke pagina's voor dienstinformatie",
-        servicesBadge: "DIENSTEN",
-        servicesLabel: "Onze diensten", servicesTitle: "Acht diensten voor huis en vastgoed",
-        servicesDesc: "Bekijk distributie, schoonmaak, logistiek, conciërgediensten, onderhoud, elektriciteit, loodgieterswerk en schilderwerk in Nederland.",
-        whyLabel: "Zo werkt het", whyTitle: "Kies een dienst en stuur een aanvraag.",
-        whyDesc: "Selecteer de gewenste dienst, beschrijf het werk en verstuur uw offerteaanvraag via de website.",
-        whyLocal: "Kies een dienst", whyTeam: "Beschrijf het werk", whyFlexible: "Verstuur uw aanvraag", whyQuality: "Bekijk de dienstinformatie",
-        tagDistribution: "Distributie", tagHome: "Schoonmaak",
-        tagLogistics: "Logistiek", tagConcierge: "Conciërgediensten", tagMaint: "Onderhoud",
-        tagElec: "Elektriciteit", tagPlumb: "Loodgieterij", tagDeco: "Schilderen",
-        quickView: "Bekijk details", viewService: "Bekijk dienst", servicePreviewClose: "Sluit dienstdetails",
-        svcDistributionTitle: "Distributiediensten", svcDistributionDesc: "Orderverwerking, voorraadcoördinatie en bezorgplanning voor woningen en bedrijven.",
-        svcHomeTitle: "Schoonmaakdiensten", svcHomeDesc: "Schoonmaak voor woningen en bedrijven, met opties voor regulier en grondig schoonmaken, opleveringsschoonmaak, tapijt, meubels en ramen.",
-        svcLogisticsTitle: "Logistieke diensten", svcLogisticsDesc: "Lokaal vervoer, ophalen, voorraadbeheer en logistieke coördinatie voor vastgoed en bedrijven.",
-        svcConciergeTitle: "Conciërgediensten", svcConciergeDesc: "Vastgoedbezoeken, sleutelbeheer en praktische coördinatie voor bewoners, gasten en eigenaren.",
-        svcMaintTitle: "Vastgoedonderhoud", svcMaintDesc: "Gepland onderhoud en reparaties voor woningen en bedrijfspanden, waaronder dakwerk en dakgoten.",
-        svcElecTitle: "Elektrische diensten", svcElecDesc: "Elektrische installatie, herbedrading, inspecties, verlichting en laadpaalinstallatie voor woningen en bedrijven.",
-        svcPlumbTitle: "Loodgietersdiensten", svcPlumbDesc: "Loodgieters- en verwarmingswerk, zoals badkamerinstallaties, ketelwerk, lekreparaties, centrale verwarming en verstopte afvoeren.",
-        svcDecoTitle: "Schilder- en decoratiewerk", svcDecoDesc: "Binnen- en buitenschilderwerk, stucwerk, tegels, vloeren en timmerwerk.",
-        findOutMoreLink: "MEER INFORMATIE →",
-        ctaTitle: "Hulp nodig met uw woning?",
-        ctaDesc: "Gebruik het offerteformulier om de gewenste dienst en het werk te beschrijven.",
-        contactToday: "Vraag een offerte aan", callUs: "Vraag een offerte aan",
-        footerTagline: "Diensten voor huis en vastgoed in Nederland.",
-        footerServices: "Diensten", footerCompany: "Bedrijf", footerAbout: "Over Ons",
-        footerContact: "Contact", footerPrivacy: "Privacybeleid", footerCookies: "Cookiebeleid",
-        footerTerms: "Algemene Voorwaarden", allRights: "Alle rechten voorbehouden.",
-        cookieText: 'Deze website bewaart uw taalvoorkeur en uw keuze voor de cookiemelding in uw browser. Lees het <a href="#privacy" onclick="showPage(\'privacy\')">privacybeleid</a> en het <a href="#cookies" onclick="showPage(\'cookies\')">cookiebeleid</a>.',
-        accept: "Accepteren", decline: "Weigeren",
-        modalTitle: "Vraag een offerte aan", modalDesc: "Vul het formulier in om uw offerteaanvraag te versturen.",
-        labelName: "Volledige Naam *", labelEmail: "E-mail *", labelPhone: "Telefoon",
-        labelService: "Dienst *", labelMessage: "Bericht",
-        selectService: "Selecteer een dienst…",
-        formConsent: "Ik ga akkoord met de verwerking van mijn gegevens zoals beschreven in het Privacybeleid en stem in met contact over dit verzoek.",
-        submitQuote: "Verzoek Versturen", successTitle: "Bedankt!",
-        successMsg: "Uw aanvraag is ontvangen.",
-        closeBtn: "Sluiten", backHome: "← Terug naar Home",
-        serviceQuoteTitle: "Vraag een offerte aan voor deze dienst",
-        privacyTitle: "Privacybeleid",
-        privacyIntro: "Dit beleid beschrijft welke informatie het offerteformulier naar Holland Diensten verstuurt en hoe die informatie wordt gebruikt om uw aanvraag te beheren.",
-        privacyH1: "Gegevens die wij ontvangen", privacyP1: "Bij een offerteaanvraag verstuurt het formulier uw naam, e-mailadres, gekozen dienst en eventueel uw telefoonnummer of bericht, samen met uw taalvoorkeur. Het formulier vraagt niet om een adres.",
-        privacyH2: "Hoe Wij Uw Gegevens Gebruiken",
-        privacyL1: "Om op aanvragen te reageren en offertes te verstrekken", privacyL2: "Om uw offerteaanvraag te beheren",
-        privacyL3: "Om de aanvraag in het offertesysteem op te slaan", privacyL4: "Om aan wettelijke verplichtingen te voldoen",
-        privacyH3: "Uw rechten", privacyP2: "Neem voor vragen over uw persoonsgegevens of een verzoek daarover contact op via +31641298894.",
-        cookieTitle: "Cookiebeleid",
-        cookieIntro: "Deze website gebruikt lokale browseropslag om uw taalvoorkeur en keuze voor de cookiemelding te onthouden.",
-        cookieH1: "Essentiële opslag", cookieP1: "Lokale opslag bewaart uw taalvoorkeur en of u de cookiemelding accepteerde of weigerde; de website plaatst geen essentiële cookies.",
-        cookieH2: "Analytische cookies", cookieP2: "De website laadt momenteel geen analyse- of advertentiecookies.",
-        cookieH3: "Opslag beheren", cookieP3: "U kunt de melding accepteren of weigeren. U kunt lokale opslag ook wissen via uw browserinstellingen.",
-        termsTitle: "Algemene Voorwaarden",
-        termsIntro: "Door deze website en onze diensten te gebruiken, gaat u akkoord met deze voorwaarden.",
-        termsH1: "Diensten", termsP1: "Met het versturen van het offerteformulier dient u een aanvraag in; hiermee bevestigt u geen boeking of serviceovereenkomst.",
-        termsH2: "Voordat u verdergaat", termsP2: "Stem de omvang, beschikbaarheid, planning en voorwaarden van werkzaamheden rechtstreeks met Holland Diensten af voordat u verdergaat.",
-        termsH3: "Aanvragen", termsP3: "Neem voor vragen over een offerteaanvraag of bestaande aanvraag contact op via +31641298894."
+        aboutLabel: "About Holland Diensten",
+        aboutTitle: "Home and Property Services in the Netherlands",
+        aboutP1: "Holland Diensten offers eight services for homes and businesses: distribution, home cleaning, logistics, concierge services, maintenance, electrical work, plumbing and decorating.",
+        aboutP2: "Choose a service and use the quote form to describe the work you need.",
+        check1: "Eight listed home and property services",
+        check2: "Services for homes and businesses",
+        check3: "Quote requests submitted through the website",
+        check4: "English and Dutch site content",
+        check5: "Service details are available on individual pages",
+        servicesBadge: "SERVICES",
+        servicesLabel: "Our Services", servicesTitle: "Eight Home and Property Services",
+        servicesDesc: "Explore distribution, home cleaning, logistics, concierge services, maintenance, electrical, plumbing and decorating for the Netherlands.",
+        whyLabel: "How it works", whyTitle: "Choose a service and send an enquiry.",
+        whyDesc: "Select the service you need, describe the work and submit a quote request through the website.",
+        whyLocal: "Choose a service", whyTeam: "Describe the work", whyFlexible: "Send your request", whyQuality: "Review the service details",
+        tagDistribution: "Distribution", tagHome: "Home Cleaning Services",
+        tagLogistics: "Logistics", tagConcierge: "Concierge Services", tagMaint: "Maintenance",
+        tagElec: "Electrical", tagPlumb: "Plumbing", tagDeco: "Decorating",
+        quickView: "Quick view", viewService: "View service", servicePreviewClose: "Close service details",
+        svcDistributionTitle: "Distribution Services", svcDistributionDesc: "Order handling, stock coordination and delivery planning for homes and businesses.",
+        svcHomeTitle: "Home Cleaning Services", svcHomeDesc: "Home and commercial cleaning options include regular, deep, move-out, carpet, upholstery and window cleaning.",
+        svcLogisticsTitle: "Logistics Services", svcLogisticsDesc: "Local transport, collection, inventory handling and logistics coordination for properties and businesses.",
+        svcConciergeTitle: "Concierge Services", svcConciergeDesc: "Property visits, key holding and practical coordination for residents, guests and owners.",
+        svcMaintTitle: "Property Maintenance", svcMaintDesc: "Planned property maintenance and repairs for residential and commercial buildings, including roofing and guttering.",
+        svcElecTitle: "Electrical Services", svcElecDesc: "Electrical installation, rewiring, inspections, lighting and EV charger installation for homes and businesses.",
+        svcPlumbTitle: "Plumbing Services", svcPlumbDesc: "Plumbing and heating options include bathroom installations, boiler work, leak repairs, central heating and blocked drains.",
+        svcDecoTitle: "Painting & Decorating", svcDecoDesc: "Interior and exterior painting, plastering, tiling, flooring and carpentry options.",
+        findOutMoreLink: "FIND OUT MORE →",
+        ctaTitle: "Need help with your property?",
+        ctaDesc: "Use the quote form to tell us which service you need and describe the work.",
+        contactToday: "Get a Free Quote", callUs: "Request a quote",
+        footerTagline: "Home and property services in the Netherlands.",
+        footerServices: "Services", footerCompany: "Company", footerAbout: "About Us",
+        footerContact: "Contact", footerPrivacy: "Privacy Policy", footerCookies: "Cookie Policy",
+        footerTerms: "Terms & Conditions", allRights: "All rights reserved.",
+        cookieText: 'This site stores your language preference and cookie notice choice in your browser. Read the <a href="#privacy" onclick="showPage(\'privacy\')">Privacy Policy</a> and <a href="#cookies" onclick="showPage(\'cookies\')">Cookie Policy</a>.',
+        accept: "Accept", decline: "Decline",
+        modalTitle: "Request a Free Quote", modalDesc: "Complete the form to send your quote request.",
+        labelName: "Full Name *", labelEmail: "Email *", labelPhone: "Phone",
+        labelService: "Service *", labelMessage: "Message",
+        selectService: "Select a service…",
+        formConsent: "I agree to the processing of my data as described in the Privacy Policy and consent to being contacted about this enquiry.",
+        submitQuote: "Send Request", successTitle: "Thank you!",
+        successMsg: "Your request has been received.",
+        closeBtn: "Close", backHome: "← Back to Home",
+        serviceQuoteTitle: "Get a quote for this service",
+        privacyTitle: "Privacy Policy",
+        privacyIntro: "This policy explains what information the quote form sends to Holland Diensten and how that information is used to manage your enquiry.",
+        privacyH1: "Information We Collect", privacyP1: "When you submit a quote request, the form sends your name, email address, selected service, and any optional phone number or message you provide, together with your language preference. It does not ask for an address.",
+        privacyH2: "How We Use Your Data",
+        privacyL1: "To respond to enquiries and provide quotes", privacyL2: "To manage the quote enquiry you submit",
+        privacyL3: "To retain the request in the quote system", privacyL4: "To comply with legal obligations",
+        privacyH3: "Your Rights", privacyP2: "For questions about your personal data or to make a data request, contact +31641298894.",
+        cookieTitle: "Cookie Policy",
+        cookieIntro: "This site uses browser local storage to remember your language preference and cookie notice choice.",
+        cookieH1: "Essential Storage", cookieP1: "Local storage is used for the language preference and the accepted or declined cookie notice choice; the site does not set essential cookies.",
+        cookieH2: "Analytics Cookies", cookieP2: "The site does not currently load analytics or advertising cookies.",
+        cookieH3: "Managing Storage", cookieP3: "You can accept or decline the notice. You can also clear local storage in your browser settings.",
+        termsTitle: "Terms & Conditions",
+        termsIntro: "By using this website and our services you agree to these terms.",
+        termsH1: "Services", termsP1: "Submitting the quote form sends an enquiry; it does not confirm a booking or service agreement.",
+        termsH2: "Before proceeding", termsP2: "Confirm the scope, availability, timing and terms of any work directly with Holland Diensten before proceeding.",
+        termsH3: "Enquiries", termsP3: "For questions about a quote request or an existing enquiry, contact +31641298894."
       }
     };
 
-    let currentLang = localStorage.getItem('cleannova_lang') || 'en';
+    let currentLang = 'en';
 
-    function setLang(lang) {
-      currentLang = lang;
-      localStorage.setItem('cleannova_lang', lang);
-      document.getElementById('langEn').classList.toggle('active', lang === 'en');
-      document.getElementById('langNl').classList.toggle('active', lang === 'nl');
-      document.documentElement.lang = lang;
-    document.title = lang === 'nl'
-      ? 'Woning- en zakelijke diensten in Nederland | Holland Diensten'
-      : 'Home & Property Services in the Netherlands | Holland Diensten';
-    const description = document.querySelector('meta[name="description"]');
-    if (description) description.content = lang === 'nl'
-      ? 'Ontdek de diensten van Holland Diensten in Nederland: distributie, schoonmaak, logistiek, conciërge, onderhoud, elektra, loodgieterswerk en decoratie.'
-      : 'Explore Holland Diensten home and property services in the Netherlands: distribution, home cleaning, logistics, concierge, maintenance, electrical, plumbing and decorating.';
-      document.body.classList.toggle('lang-nl', lang === 'nl');
-      document.body.classList.toggle('lang-en', lang === 'en');
-      const t = translations[lang];
-      document.querySelectorAll('[data-i18n]').forEach(el => {
-        const key = el.getAttribute('data-i18n');
-        if (t[key] !== undefined) {
-          if (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA') {
-            el.placeholder = t[key];
-          } else if (key === 'cookieText') {
-            el.innerHTML = t[key];
-          } else {
-            el.innerHTML = t[key];
-          }
-        }
-      });
-      // Update hero if needed
-      updateHeroText();
-    }
+
 
     // ===== Hero Slider =====
     const heroData = [
-      { badge: {en:'Distribution', nl:'Distributie'}, title: {en:'Distribution Services in the Netherlands', nl:'Distributiediensten in Nederland'}, desc: {en:'Distribution coordination for homes and businesses, including order handling, stock coordination and delivery planning.', nl:'Distributiecoördinatie voor woningen en bedrijven, inclusief orderverwerking, voorraadcoördinatie en bezorgplanning.'}, href:'/distribution.html', image:'/images/service-distribution.webp', imageAlt:'A warehouse worker reviewing inventory in an aisle' },
-      { badge: {en:'Home Cleaning', nl:'Schoonmaak'}, title: {en:'Home Cleaning Services in the Netherlands', nl:'Schoonmaakdiensten in Nederland'}, desc: {en:'Home and commercial cleaning options include regular, deep, move-out, carpet, upholstery and window cleaning.', nl:'Schoonmaak voor woningen en bedrijven, met opties voor regulier en grondig schoonmaken, opleveringsschoonmaak, tapijt, meubels en ramen.'}, href:'/home-cleaning.html', image:'/images/service-home-cleaning.webp', imageAlt:'A cleaner wiping furniture in a bright modern home' },
-      { badge: {en:'Logistics', nl:'Logistiek'}, title: {en:'Logistics Services in the Netherlands', nl:'Logistieke diensten in Nederland'}, desc: {en:'Local transport, collection, inventory handling and logistics coordination for properties and businesses.', nl:'Lokaal vervoer, ophalen, voorraadbeheer en logistieke coördinatie voor vastgoed en bedrijven.'}, href:'/logistics.html', image:'/images/service-logistics.webp', imageAlt:'Warehouse storage racks with boxed inventory' },
-      { badge: {en:'Concierge Services', nl:'Conciërgediensten'}, title: {en:'Concierge Services in the Netherlands', nl:'Conciërgediensten in Nederland'}, desc: {en:'Property visits, key holding and practical coordination for residents, guests and owners.', nl:'Vastgoedbezoeken, sleutelbeheer en praktische coördinatie voor bewoners, gasten en eigenaren.'}, href:'/concierge-services.html', image:'/images/service-concierge.webp', imageAlt:'A contemporary property lobby with a seating area' },
-      { badge: {en:'Electrical', nl:'Elektrische diensten'}, title: {en:'Electrical Services in the Netherlands', nl:'Elektrische diensten in Nederland'}, desc: {en:'Electrical installation, rewiring, inspections, lighting and EV charger installation for homes and businesses.', nl:'Elektrische installatie, herbedrading, inspecties, verlichting en laadpaalinstallatie voor woningen en bedrijven.'}, href:'/electrical.html', image:'/images/service-electrical.webp', imageAlt:'A technician testing equipment inside an electrical panel' },
-      { badge: {en:'Plumbing', nl:'Loodgieterswerk'}, title: {en:'Plumbing Services in the Netherlands', nl:'Loodgieterswerk in Nederland'}, desc: {en:'Bathroom installations, boiler work, leak repairs, central heating and blocked drains.', nl:'Badkamerinstallaties, ketelwerk, lekreparaties, centrale verwarming en verstopte afvoeren.'}, href:'/plumbing.html', image:'/images/service-plumbing.webp', imageAlt:'A plumber working on pipes beneath a sink' },
-      { badge: {en:'Decorating', nl:'Schilderwerk'}, title: {en:'Painting & Decorating in the Netherlands', nl:'Schilder- en behangwerk in Nederland'}, desc: {en:'Interior and exterior painting, plastering, tiling, flooring and carpentry options.', nl:'Binnen- en buitenschilderwerk, stucwerk, tegels, vloeren en timmerwerk.'}, href:'/decorating.html', image:'/images/service-decorating.webp', imageAlt:'A paint roller applying blue paint to a white wall' },
-      { badge: {en:'Maintenance', nl:'Onderhoud'}, title: {en:'Property Maintenance in the Netherlands', nl:'Vastgoedonderhoud in Nederland'}, desc: {en:'Planned property maintenance and repairs for residential and commercial buildings, including roofing and guttering.', nl:'Gepland onderhoud en reparaties voor woningen en bedrijfspanden, waaronder dakwerk en dakgoten.'}, href:'/maintenance.html', image:'/images/service-maintenance.webp', imageAlt:'A worker applying sealant to a window frame' }
+      { badge: {en:'Distribution', nl:'Distribution'}, title: {en:'Distribution Services in the Netherlands', nl:'Distribution Services in the Netherlands'}, desc: {en:'Distribution coordination for homes and businesses, including order handling, stock coordination and delivery planning.', nl:'Distribution coordination for homes and businesses, including order handling, stock coordination and delivery planning.'}, href:'/distribution.html', image:'/images/service-distribution.webp', imageAlt:'A warehouse worker reviewing inventory in an aisle' },
+      { badge: {en:'Home Cleaning', nl:'Home Cleaning'}, title: {en:'Home Cleaning Services in the Netherlands', nl:'Home Cleaning Services in the Netherlands'}, desc: {en:'Home and commercial cleaning options include regular, deep, move-out, carpet, upholstery and window cleaning.', nl:'Home and commercial cleaning options include regular, deep, move-out, carpet, upholstery and window cleaning.'}, href:'/home-cleaning.html', image:'/images/service-home-cleaning.webp', imageAlt:'A cleaner wiping furniture in a bright modern home' },
+      { badge: {en:'Logistics', nl:'Logistics'}, title: {en:'Logistics Services in the Netherlands', nl:'Logistics Services in the Netherlands'}, desc: {en:'Local transport, collection, inventory handling and logistics coordination for properties and businesses.', nl:'Local transport, collection, inventory handling and logistics coordination for properties and businesses.'}, href:'/logistics.html', image:'/images/service-logistics.webp', imageAlt:'Warehouse storage racks with boxed inventory' },
+      { badge: {en:'Concierge Services', nl:'Concierge Services'}, title: {en:'Concierge Services in the Netherlands', nl:'Concierge Services in the Netherlands'}, desc: {en:'Property visits, key holding and practical coordination for residents, guests and owners.', nl:'Property visits, key holding and practical coordination for residents, guests and owners.'}, href:'/concierge-services.html', image:'/images/service-concierge.webp', imageAlt:'A contemporary property lobby with a seating area' },
+      { badge: {en:'Electrical', nl:'Electrical'}, title: {en:'Electrical Services in the Netherlands', nl:'Electrical Services in the Netherlands'}, desc: {en:'Electrical installation, rewiring, inspections, lighting and EV charger installation for homes and businesses.', nl:'Electrical installation, rewiring, inspections, lighting and EV charger installation for homes and businesses.'}, href:'/electrical.html', image:'/images/service-electrical.webp', imageAlt:'A technician testing equipment inside an electrical panel' },
+      { badge: {en:'Plumbing', nl:'Plumbing'}, title: {en:'Plumbing Services in the Netherlands', nl:'Plumbing Services in the Netherlands'}, desc: {en:'Bathroom installations, boiler work, leak repairs, central heating and blocked drains.', nl:'Bathroom installations, boiler work, leak repairs, central heating and blocked drains.'}, href:'/plumbing.html', image:'/images/service-plumbing.webp', imageAlt:'A plumber working on pipes beneath a sink' },
+      { badge: {en:'Decorating', nl:'Decorating'}, title: {en:'Painting & Decorating in the Netherlands', nl:'Painting & Decorating in the Netherlands'}, desc: {en:'Interior and exterior painting, plastering, tiling, flooring and carpentry options.', nl:'Interior and exterior painting, plastering, tiling, flooring and carpentry options.'}, href:'/decorating.html', image:'/images/service-decorating.webp', imageAlt:'A paint roller applying blue paint to a white wall' },
+      { badge: {en:'Maintenance', nl:'Maintenance'}, title: {en:'Property Maintenance in the Netherlands', nl:'Property Maintenance in the Netherlands'}, desc: {en:'Planned property maintenance and repairs for residential and commercial buildings, including roofing and guttering.', nl:'Planned property maintenance and repairs for residential and commercial buildings, including roofing and guttering.'}, href:'/maintenance.html', image:'/images/service-maintenance.webp', imageAlt:'A worker applying sealant to a window frame' }
     ];
     let currentSlide = 0;
     let slideTimer;
@@ -1289,19 +1259,20 @@
     }
 
     // ===== Pages =====
-    function showHome() {
+    function showHome({ scroll = true } = {}) {
       document.getElementById('homePage').style.display = 'block';
       document.querySelectorAll('.page-section').forEach(p => p.classList.remove('active'));
-      window.scrollTo({ top: 0, behavior: 'smooth' });
+      if (scroll) window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
     function navigateHomeSection(id, event) {
       event.preventDefault();
-      showHome();
+      event.stopPropagation();
+      showHome({ scroll: false });
       history.pushState(null, '', '/#' + id);
-      setTimeout(() => {
+      requestAnimationFrame(() => {
         document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' });
-      }, 0);
+      });
     }
 
     function showPage(name) {
@@ -1414,7 +1385,7 @@
       const btn = form.querySelector('button[type="submit"]');
       const originalText = btn.textContent;
       btn.disabled = true;
-      btn.textContent = currentLang === 'nl' ? 'Verzenden...' : 'Sending...';
+      btn.textContent = currentLang === 'nl' ? 'Sending...' : 'Sending...';
 
       const data = {
         name: form.name.value.trim(),
@@ -1441,7 +1412,7 @@
         form.reset();
       } catch (err) {
         alert(currentLang === 'nl'
-          ? 'Er is iets misgegaan. Probeer het later opnieuw.'
+          ? 'Something went wrong. Please try again later.'
           : 'Something went wrong. Please try again later.');
         console.error(err);
       } finally {
@@ -1479,9 +1450,7 @@
     // ===== Init =====
     document.addEventListener('DOMContentLoaded', () => {
       initDots();
-      resetTimer();
-      setLang(currentLang);
-      const linkedPage = location.hash.slice(1);
+      resetTimer();const linkedPage = location.hash.slice(1);
       if (['privacy', 'cookies', 'terms'].includes(linkedPage)) showPage(linkedPage);
       if (!window.hdCookie || !window.hdCookie.get()) {
         setTimeout(() => document.getElementById('cookieBanner').classList.add('show'), 800);

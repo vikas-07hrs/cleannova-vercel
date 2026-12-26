@@ -132,7 +132,7 @@
       header {
         position: sticky;
         top: 0;
-        z-index: 100;
+z-index: 100;
         background: var(--white);
         box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
       }
@@ -559,7 +559,7 @@
         position: fixed;
         inset: 0;
         background: rgba(15, 23, 42, 0.6);
-        z-index: 200;
+z-index: 200;
         display: none;
         align-items: center;
         justify-content: center;
@@ -608,7 +608,7 @@
         align-items: center;
         justify-content: center;
         border: 1px solid var(--border);
-        z-index: 10;
+z-index: 10;
       }
 
       .modal-close:hover {
@@ -804,17 +804,17 @@
   <script src="/js/site-header.js?v=20261226v1"></script>
 
     <section class="page-hero">
-      <a class="page-hero-image-link" href="/#svc-distribution" aria-label="Distribution service on the homepage" data-i18n-aria-en="Distribution service on the homepage" data-i18n-aria-nl="Distributiedienst op de startpagina"><img
+      <a class="page-hero-image-link" href="/#svc-distribution" aria-label="Distribution service on the homepage" data-i18n-aria-en="Distribution service on the homepage" data-i18n-aria-nl="Distribution service on the homepage"><img
           src="/images/service-distribution.webp"
           alt="A warehouse worker reviewing inventory in an aisle"
           data-i18n-alt-en="A warehouse worker reviewing inventory in an aisle"
-          data-i18n-alt-nl="Een magazijnmedewerker controleert de voorraad in een magazijnpad" width="1600" height="1000" decoding="async"
+          data-i18n-alt-nl="A warehouse worker reviewing inventory in an aisle" width="1600" height="1000" decoding="async"
       /></a>
       <div class="page-hero-content">
         <div class="container">
           <div class="page-hero-text">
             <div class="breadcrumb">
-              <a href="/" data-i18n-en="Home" data-i18n-nl="Home">Home</a> · <a href="/#services" data-i18n-en="Services" data-i18n-nl="Diensten">Services</a> · <span data-i18n-en="Distribution" data-i18n-nl="Distributie">Distribution</span>
+              <a href="/" data-i18n-en="Home">Home</a> · <a href="/#services" data-i18n-en="Services">Services</a> · <span data-i18n-en="Distribution">Distribution</span>
             </div>
             <div class="badge" id="i18n-tag">Distribution</div>
             <h1 id="i18n-title">Distribution Services in the Netherlands</h1>
@@ -838,7 +838,7 @@
           <div>
             <div class="section-label" id="i18n-offer">What we offer</div>
             <h2 class="section-title" id="i18n-included">Available distribution services</h2>
-            <p style="color: var(--text-light); margin-bottom: 8px" data-i18n-en="Tell us what needs to be handled, where it needs to go and any timing requirements." data-i18n-nl="Vertel ons wat er moet worden afgehandeld, waar het naartoe moet en welke timing nodig is.">
+            <p style="color: var(--text-light); margin-bottom: 8px" data-i18n-en="Tell us what needs to be handled, where it needs to go and any timing requirements.">
               Tell us what needs to be handled, where it needs to go and any timing requirements.
             </p>
             <ul class="feature-list" id="i18n-features">
@@ -923,68 +923,68 @@
 
     <div class="modal-overlay" id="quoteModal">
       <div class="modal">
-        <button class="modal-close" onclick="closeQuote()" aria-label="Close" data-i18n-aria-en="Close" data-i18n-aria-nl="Sluiten">
+        <button class="modal-close" onclick="closeQuote()" aria-label="Close" data-i18n-aria-en="Close" data-i18n-aria-nl="Close">
           ×
         </button>
         <div id="quoteForm">
-          <h3 data-i18n-en="Request a Free Quote" data-i18n-nl="Vraag een gratis offerte aan">Request a Free Quote</h3>
+          <h3 data-i18n-en="Request a Free Quote">Request a Free Quote</h3>
           <p>
-            <span data-i18n-en="Complete the form to send your quote request." data-i18n-nl="Vul het formulier in om uw offerteaanvraag te versturen.">Complete the form to send your quote request.</span>
+            <span data-i18n-en="Complete the form to send your quote request.">Complete the form to send your quote request.</span>
           </p>
           <form onsubmit="submitQuote(event)">
             <div class="form-group">
-              <label data-i18n-en="Full Name *" data-i18n-nl="Volledige naam *">Full Name *</label
+              <label data-i18n-en="Full Name *">Full Name *</label
               ><input
                 type="text"
                 required
                 name="name"
                 placeholder="John Smith"
                 data-i18n-placeholder-en="John Smith"
-                data-i18n-placeholder-nl="Uw naam"
+                data-i18n-placeholder-nl="Your name"
               />
             </div>
             <div class="form-group">
-              <label data-i18n-en="Email *" data-i18n-nl="E-mailadres *">Email *</label
+              <label data-i18n-en="Email *">Email *</label
               ><input
                 type="email"
                 required
                 name="email"
                 placeholder="john@example.com"
                 data-i18n-placeholder-en="john@example.com"
-                data-i18n-placeholder-nl="naam@example.com"
+                data-i18n-placeholder-nl="john@example.com"
               />
             </div>
             <div class="form-group">
-              <label data-i18n-en="Phone" data-i18n-nl="Telefoon">Phone</label
+              <label data-i18n-en="Phone">Phone</label
               ><input type="tel" name="phone" />
             </div>
             <div class="form-group">
-              <label data-i18n-en="Service *" data-i18n-nl="Dienst *">Service *</label>
+              <label data-i18n-en="Service *">Service *</label>
               <select name="service" required>
-                <option value="distribution" data-i18n-en="Distribution" data-i18n-nl="Distributie">Distribution</option>
-                <option value="home" data-i18n-en="Home Cleaning" data-i18n-nl="Schoonmaak">Home Cleaning</option>
-                <option value="logistics" data-i18n-en="Logistics" data-i18n-nl="Logistiek">Logistics</option>
-                <option value="concierge" data-i18n-en="Concierge Services" data-i18n-nl="Conciërgediensten">Concierge Services</option>
-                <option value="maint" data-i18n-en="Maintenance" data-i18n-nl="Onderhoud">Maintenance</option>
-                <option value="elec" data-i18n-en="Electrical" data-i18n-nl="Elektriciteit">Electrical</option>
-                <option value="plumb" data-i18n-en="Plumbing" data-i18n-nl="Loodgieterij">Plumbing</option>
-                <option value="deco" data-i18n-en="Decorating" data-i18n-nl="Schilderwerk">Decorating</option>
+                <option value="distribution" data-i18n-en="Distribution">Distribution</option>
+                <option value="home" data-i18n-en="Home Cleaning">Home Cleaning</option>
+                <option value="logistics" data-i18n-en="Logistics">Logistics</option>
+                <option value="concierge" data-i18n-en="Concierge Services">Concierge Services</option>
+                <option value="maint" data-i18n-en="Maintenance">Maintenance</option>
+                <option value="elec" data-i18n-en="Electrical">Electrical</option>
+                <option value="plumb" data-i18n-en="Plumbing">Plumbing</option>
+                <option value="deco" data-i18n-en="Decorating">Decorating</option>
               </select>
             </div>
             <div class="form-group">
-              <label data-i18n-en="Message" data-i18n-nl="Bericht">Message</label
+              <label data-i18n-en="Message">Message</label
               ><textarea
                 name="message"
                 placeholder="Tell us about your requirements…"
                 data-i18n-placeholder-en="Tell us about your requirements…"
-                data-i18n-placeholder-nl="Beschrijf uw aanvraag…"
+                data-i18n-placeholder-nl="Tell us about your requirements…"
               ></textarea>
             </div>
             <div class="form-consent">
               <input type="checkbox" required id="consentCheck" />
               <label for="consentCheck"
                 data-i18n-en="I agree to the processing of my data as described in the Privacy Policy."
-                data-i18n-nl="Ik ga akkoord met de verwerking van mijn gegevens zoals beschreven in het privacybeleid."
+
                 >I agree to the processing of my data as described in the
                 Privacy Policy.</label
               >
@@ -1004,19 +1004,19 @@
                   cursor: pointer;
                 "
               >
-                <span data-i18n-en="Cancel" data-i18n-nl="Annuleren">Cancel</span>
+                <span data-i18n-en="Cancel">Cancel</span>
               </button>
-              <button type="submit" class="btn-primary" data-i18n-en="Send Request" data-i18n-nl="Verstuur aanvraag">Send Request</button>
+              <button type="submit" class="btn-primary" data-i18n-en="Send Request">Send Request</button>
             </div>
           </form>
         </div>
         <div class="form-success" id="quoteSuccess">
           <div class="icon">✓</div>
-          <h3 data-i18n-en="Thank you!" data-i18n-nl="Bedankt!">Thank you!</h3>
+          <h3 data-i18n-en="Thank you!">Thank you!</h3>
           <p>
-            <span data-i18n-en="Your request has been received." data-i18n-nl="Uw aanvraag is ontvangen.">Your request has been received.</span>
+            <span data-i18n-en="Your request has been received.">Your request has been received.</span>
           </p>
-          <button class="btn-primary" onclick="closeQuote()" data-i18n-en="Close" data-i18n-nl="Sluiten">Close</button>
+          <button class="btn-primary" onclick="closeQuote()" data-i18n-en="Close">Close</button>
         </div>
       </div>
     </div>
@@ -1039,7 +1039,7 @@
         const btn = form.querySelector('button[type="submit"]');
         const lang = document.documentElement.lang === "nl" ? "nl" : "en";
         btn.disabled = true;
-        btn.textContent = lang === "nl" ? "Verzenden..." : "Sending...";
+        btn.textContent = lang === "nl" ? "Sending..." : "Sending...";
         try {
           const res = await fetch("/api/quotes", {
             method: "POST",
@@ -1060,12 +1060,12 @@
         } catch (err) {
           alert(
             lang === "nl"
-              ? "Er is iets misgegaan. Probeer het opnieuw."
+              ? "Something went wrong. Please try again."
               : "Something went wrong. Please try again.",
           );
         } finally {
           btn.disabled = false;
-          btn.textContent = lang === "nl" ? "Verstuur aanvraag" : "Send Request";
+          btn.textContent = lang === "nl" ? "Send Request" : "Send Request";
         }
       }
       document.getElementById("quoteModal").addEventListener("click", (e) => {
@@ -1101,94 +1101,34 @@
             navDeco: "Decorating",
           },
           nl: {
-            topBar: "Diensten voor huis en vastgoed in Nederland",
-            tag: "Distributie",
-            title: "Distributiediensten in Nederland",
-            desc: "Distributiecoördinatie voor woningen en bedrijven, inclusief orderverwerking, voorraadcoördinatie en bezorgplanning.",
-            offerLabel: "Wat wij bieden",
-            included: "Beschikbare distributiediensten",
-            features: ["Orderverwerking en verzendcoördinatie", "Voorraad- en inventariscoördinatie", "Bezorgplanning en -roosters", "Lokale distributieondersteuning", "Voor woningen en bedrijven"],
-            quote: "Gratis Offerte",
-            freeQuote: "OFFERTE",
-            call: "Offerte aanvragen",
-            sideTitle: "Vraag een gratis offerte",
-            sideDesc: "Vertel wat u nodig heeft en verstuur uw aanvraag via het formulier.",
-            ready: "Klaar om te beginnen?",
-            contact: "NEEM CONTACT OP",
-            navDistribution: "Distributie",
-            navHome: "Schoonmaak",
-            navLogistics: "Logistiek",
-            navConcierge: "Conciërgediensten",
-            navMaint: "Onderhoud",
-            navElec: "Elektriciteit",
-            navPlumb: "Loodgieterij",
-            navDeco: "Schilderen",
+            topBar: "Home and property services in the Netherlands",
+            tag: "Distribution",
+            title: "Distribution Services in the Netherlands",
+            desc: "Distribution coordination for homes and businesses, including order handling, stock coordination and delivery planning.",
+            offerLabel: "What we offer",
+            included: "Available distribution services",
+            features: ["Order handling and dispatch coordination", "Stock and inventory coordination", "Delivery planning and scheduling", "Local distribution support", "Residential and commercial requirements"],
+            quote: "Get a Free Quote",
+            freeQuote: "FREE QUOTE",
+            call: "Request a quote",
+            sideTitle: "Request a free quote",
+            sideDesc: "Tell us what you need and send your request using the form.",
+            ready: "Ready to get started?",
+            contact: "CONTACT US TODAY",
+            navDistribution: "Distribution",
+            navHome: "Home Cleaning",
+            navLogistics: "Logistics",
+            navConcierge: "Concierge Services",
+            navMaint: "Maintenance",
+            navElec: "Electrical",
+            navPlumb: "Plumbing",
+            navDeco: "Decorating",
           },
         };
 
-        function setLang(lang) {
-          if (!T[lang]) lang = "en";
-          localStorage.setItem("cleannova_lang", lang);
-          document.documentElement.lang = lang;
-          document.body.classList.toggle("lang-nl", lang === "nl");
-          const enBtn = document.getElementById("langEn");
-          const nlBtn = document.getElementById("langNl");
-          if (enBtn) enBtn.classList.toggle("active", lang === "en");
-          if (nlBtn) nlBtn.classList.toggle("active", lang === "nl");
-          const t = T[lang];
 
-          document
-            .querySelectorAll("[data-i18n-en][data-i18n-nl]")
-            .forEach((el) => {
-              el.textContent = el.getAttribute(`data-i18n-${lang}`);
-            });
-          ["alt", "aria-label", "placeholder"].forEach((attribute) => {
-            const key = attribute === "aria-label" ? "aria" : attribute;
-            document
-              .querySelectorAll(`[data-i18n-${key}-en], [data-i18n-${key}-nl]`)
-              .forEach((el) => {
-                const value = el.getAttribute(`data-i18n-${key}-${lang}`);
-                if (value !== null) el.setAttribute(attribute, value);
-              });
-          });
-
-          const map = {
-            "i18n-topBar": t.topBar,
-            "i18n-tag": t.tag,
-            "i18n-title": t.title,
-            "i18n-desc": t.desc,
-            "i18n-offer": t.offerLabel,
-            "i18n-included": t.included,
-            "i18n-quote": t.quote,
-            "i18n-freeQuote": t.freeQuote,
-            "i18n-call": t.call,
-            "i18n-sideTitle": t.sideTitle,
-            "i18n-sideDesc": t.sideDesc,
-            "i18n-ready": t.ready,
-            "i18n-contact": t.contact,
-          };
-          Object.keys(map).forEach((id) => {
-            const el = document.getElementById(id);
-            if (el) el.textContent = map[id];
-          });
-          document.querySelectorAll(".i18n-quote").forEach((el) => {
-            el.textContent = t.quote;
-          });
-          // Nav links
-          document.querySelectorAll("[data-nav]").forEach((el) => {
-            const k = el.getAttribute("data-nav");
-            if (t[k]) el.textContent = t[k];
-          });
-          // Features list
-          const fl = document.getElementById("i18n-features");
-          if (fl && t.features) {
-            fl.innerHTML = t.features.map((f) => "<li>" + f + "</li>").join("");
-          }
-        }
-        window.setLang = setLang;
-        document.addEventListener("DOMContentLoaded", () => {
-          setLang(localStorage.getItem("cleannova_lang") || "en");
-        });
+                document.addEventListener("DOMContentLoaded", () => {
+                  });
       })();
     </script>
   </body>

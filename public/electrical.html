@@ -35,7 +35,7 @@
     .container { max-width: 1280px; margin: 0 auto; padding: 0 24px; }
     .top-bar { background: var(--dark); color: #94A3B8; font-size: 13px; padding: 8px 0; text-align: center; }
     .top-bar span { color: var(--primary); }
-    header { position: sticky; top: 0; z-index: 100; background: var(--white); box-shadow: 0 1px 3px rgba(0,0,0,0.06); }
+    header { position: sticky; top: 0;z-index: 100; background: var(--white); box-shadow: 0 1px 3px rgba(0,0,0,0.06); }
     .header-inner { display: flex; align-items: center; justify-content: space-between; height: 72px; gap: 24px; }
     .logo { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 22px; color: var(--dark); }
     .logo-icon { width: 42px; height: 42px; background: linear-gradient(135deg, var(--primary), #20B6B8); border-radius: 10px; display: flex; align-items: center; justify-content: center; color: white; font-weight: 800; font-size: 18px; }
@@ -100,12 +100,12 @@
     .footer-bottom a { color: #94A3B8; margin-left: 12px; }
     .footer-bottom a:hover { color: var(--primary); }
 
-    .modal-overlay { position: fixed; inset: 0; background: rgba(15,23,42,0.6); z-index: 200; display: none; align-items: center; justify-content: center; padding: 20px; backdrop-filter: blur(4px); }
+    .modal-overlay { position: fixed; inset: 0; background: rgba(15,23,42,0.6);z-index: 200; display: none; align-items: center; justify-content: center; padding: 20px; backdrop-filter: blur(4px); }
     .modal-overlay.show { display: flex; }
     .modal { background: white; border-radius: 16px; padding: 36px; max-width: 480px; width: 100%; position: relative; box-shadow: 0 20px 60px rgba(0,0,0,0.2); }
     .modal h3 { font-size: 22px; font-weight: 800; color: var(--dark); margin-bottom: 8px; }
     .modal p { font-size: 14px; color: var(--text-light); margin-bottom: 20px; }
-    .modal-close { position: absolute; top: 12px; right: 12px; background: var(--bg); font-size: 22px; color: var(--dark); width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center; border: 1px solid var(--border); z-index: 10; }
+    .modal-close { position: absolute; top: 12px; right: 12px; background: var(--bg); font-size: 22px; color: var(--dark); width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center; border: 1px solid var(--border);z-index: 10; }
     .modal-close:hover { background: #fee2e2; color: #dc2626; }
     .form-group { margin-bottom: 14px; }
     .form-group label { display: block; font-size: 13px; font-weight: 600; color: var(--dark); margin-bottom: 5px; }
@@ -177,11 +177,11 @@
   <script src="/js/site-header.js?v=20261226v1"></script>
 
   <section class="page-hero">
-    <a class="page-hero-image-link" href="/#svc-elec" aria-label="Electrical service on the homepage" data-i18n-aria-en="Electrical service on the homepage" data-i18n-aria-nl="Elektrische diensten op de startpagina"><img src="/images/service-electrical.webp" alt="A technician testing equipment inside an electrical panel" data-i18n-alt-en="A technician testing equipment inside an electrical panel" data-i18n-alt-nl="Een technicus test apparatuur in een elektrische kast" width="1600" height="1000" decoding="async"></a>
+    <a class="page-hero-image-link" href="/#svc-elec" aria-label="Electrical service on the homepage" data-i18n-aria-en="Electrical service on the homepage" data-i18n-aria-nl="Electrical service on the homepage"><img src="/images/service-electrical.webp" alt="A technician testing equipment inside an electrical panel" data-i18n-alt-en="A technician testing equipment inside an electrical panel" data-i18n-alt-nl="A technician testing equipment inside an electrical panel" width="1600" height="1000" decoding="async"></a>
     <div class="page-hero-content">
       <div class="container">
         <div class="page-hero-text">
-          <div class="breadcrumb"><a href="/" data-i18n-en="Home" data-i18n-nl="Home">Home</a> · <a href="/#services" data-i18n-en="Services" data-i18n-nl="Diensten">Services</a> · <span data-i18n-en="Electrical" data-i18n-nl="Elektriciteit">Electrical</span></div>
+          <div class="breadcrumb"><a href="/" data-i18n-en="Home">Home</a> · <a href="/#services" data-i18n-en="Services">Services</a> · <span data-i18n-en="Electrical">Electrical</span></div>
           <div class="badge" id="i18n-tag">Electrical</div>
           <h1 id="i18n-title">Electrical Services in the Netherlands</h1>
           <p id="i18n-desc">Electrical services for homes and businesses include installation, rewiring, inspections, lighting and EV charger installation.</p>
@@ -200,7 +200,7 @@
         <div>
           <div class="section-label" id="i18n-offer">What we offer</div>
           <h2 class="section-title" id="i18n-included">What's included</h2>
-          <p style="color:var(--text-light);margin-bottom:8px" data-i18n-en="Select the electrical work you need and include the project details in the quote request." data-i18n-nl="Kies de elektrische werkzaamheden die u nodig heeft en vermeld de projectdetails in uw offerteaanvraag.">Select the electrical work you need and include the project details in the quote request.</p>
+          <p style="color:var(--text-light);margin-bottom:8px" data-i18n-en="Select the electrical work you need and include the project details in the quote request.">Select the electrical work you need and include the project details in the quote request.</p>
           <ul class="feature-list" id="i18n-features">
             <li>Electrical installation & rewiring</li>
             <li>Electrical inspections</li>
@@ -277,43 +277,43 @@
 
   <div class="modal-overlay" id="quoteModal">
     <div class="modal">
-      <button class="modal-close" onclick="closeQuote()" aria-label="Close" data-i18n-aria-en="Close" data-i18n-aria-nl="Sluiten">×</button>
+      <button class="modal-close" onclick="closeQuote()" aria-label="Close" data-i18n-aria-en="Close" data-i18n-aria-nl="Close">×</button>
       <div id="quoteForm">
-        <h3 data-i18n-en="Request a Free Quote" data-i18n-nl="Vraag een gratis offerte aan">Request a Free Quote</h3>
-        <p data-i18n-en="Complete the form to send your quote request." data-i18n-nl="Vul het formulier in om uw offerteaanvraag te versturen.">Complete the form to send your quote request.</p>
+        <h3 data-i18n-en="Request a Free Quote">Request a Free Quote</h3>
+        <p data-i18n-en="Complete the form to send your quote request.">Complete the form to send your quote request.</p>
         <form onsubmit="submitQuote(event)">
-          <div class="form-group"><label data-i18n-en="Full Name *" data-i18n-nl="Volledige naam *">Full Name *</label><input type="text" required name="name" placeholder="John Smith" data-i18n-placeholder-en="John Smith" data-i18n-placeholder-nl="Uw naam"></div>
-          <div class="form-group"><label data-i18n-en="Email *" data-i18n-nl="E-mailadres *">Email *</label><input type="email" required name="email" placeholder="john@example.com" data-i18n-placeholder-en="john@example.com" data-i18n-placeholder-nl="naam@example.com"></div>
-          <div class="form-group"><label data-i18n-en="Phone" data-i18n-nl="Telefoon">Phone</label><input type="tel" name="phone"></div>
+          <div class="form-group"><label data-i18n-en="Full Name *">Full Name *</label><input type="text" required name="name" placeholder="John Smith" data-i18n-placeholder-en="John Smith" data-i18n-placeholder-nl="Your name"></div>
+          <div class="form-group"><label data-i18n-en="Email *">Email *</label><input type="email" required name="email" placeholder="john@example.com" data-i18n-placeholder-en="john@example.com" data-i18n-placeholder-nl="john@example.com"></div>
+          <div class="form-group"><label data-i18n-en="Phone">Phone</label><input type="tel" name="phone"></div>
           <div class="form-group">
-            <label data-i18n-en="Service *" data-i18n-nl="Dienst *">Service *</label>
+            <label data-i18n-en="Service *">Service *</label>
             <select name="service" required>
-              <option value="distribution" data-i18n-en="Distribution" data-i18n-nl="Distributie">Distribution</option>
-              <option value="home" data-i18n-en="Home Cleaning" data-i18n-nl="Schoonmaak">Home Cleaning</option>
-              <option value="logistics" data-i18n-en="Logistics" data-i18n-nl="Logistiek">Logistics</option>
-              <option value="concierge" data-i18n-en="Concierge Services" data-i18n-nl="Conciërgediensten">Concierge Services</option>
-              <option value="maint" data-i18n-en="Maintenance" data-i18n-nl="Onderhoud">Maintenance</option>
-              <option value="elec" data-i18n-en="Electrical" data-i18n-nl="Elektriciteit">Electrical</option>
-              <option value="plumb" data-i18n-en="Plumbing" data-i18n-nl="Loodgieterij">Plumbing</option>
-              <option value="deco" data-i18n-en="Decorating" data-i18n-nl="Schilderwerk">Decorating</option>
+              <option value="distribution" data-i18n-en="Distribution">Distribution</option>
+              <option value="home" data-i18n-en="Home Cleaning">Home Cleaning</option>
+              <option value="logistics" data-i18n-en="Logistics">Logistics</option>
+              <option value="concierge" data-i18n-en="Concierge Services">Concierge Services</option>
+              <option value="maint" data-i18n-en="Maintenance">Maintenance</option>
+              <option value="elec" data-i18n-en="Electrical">Electrical</option>
+              <option value="plumb" data-i18n-en="Plumbing">Plumbing</option>
+              <option value="deco" data-i18n-en="Decorating">Decorating</option>
             </select>
           </div>
-          <div class="form-group"><label data-i18n-en="Message" data-i18n-nl="Bericht">Message</label><textarea name="message" placeholder="Tell us about your requirements…" data-i18n-placeholder-en="Tell us about your requirements…" data-i18n-placeholder-nl="Beschrijf uw aanvraag…"></textarea></div>
+          <div class="form-group"><label data-i18n-en="Message">Message</label><textarea name="message" placeholder="Tell us about your requirements…" data-i18n-placeholder-en="Tell us about your requirements…" data-i18n-placeholder-nl="Tell us about your requirements…"></textarea></div>
           <div class="form-consent">
             <input type="checkbox" required id="consentCheck">
-            <label for="consentCheck" data-i18n-en="I agree to the processing of my data as described in the Privacy Policy." data-i18n-nl="Ik ga akkoord met de verwerking van mijn gegevens zoals beschreven in het privacybeleid.">I agree to the processing of my data as described in the Privacy Policy.</label>
+            <label for="consentCheck" data-i18n-en="I agree to the processing of my data as described in the Privacy Policy.">I agree to the processing of my data as described in the Privacy Policy.</label>
           </div>
           <div style="display:flex;gap:10px">
-            <button type="button" onclick="closeQuote()" style="flex:1;padding:14px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--text);font-weight:600;cursor:pointer" data-i18n-en="Cancel" data-i18n-nl="Annuleren">Cancel</button>
-            <button type="submit" class="btn-primary" style="flex:2;padding:14px" data-i18n-en="Send Request" data-i18n-nl="Verstuur aanvraag">Send Request</button>
+            <button type="button" onclick="closeQuote()" style="flex:1;padding:14px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--text);font-weight:600;cursor:pointer" data-i18n-en="Cancel">Cancel</button>
+            <button type="submit" class="btn-primary" style="flex:2;padding:14px" data-i18n-en="Send Request">Send Request</button>
           </div>
         </form>
       </div>
       <div class="form-success" id="quoteSuccess">
         <div class="icon">✓</div>
-        <h3 data-i18n-en="Thank you!" data-i18n-nl="Bedankt!">Thank you!</h3>
-        <p data-i18n-en="Your request has been received." data-i18n-nl="Uw aanvraag is ontvangen.">Your request has been received.</p>
-        <button class="btn-primary" style="margin-top:16px" onclick="closeQuote()" data-i18n-en="Close" data-i18n-nl="Sluiten">Close</button>
+        <h3 data-i18n-en="Thank you!">Thank you!</h3>
+        <p data-i18n-en="Your request has been received.">Your request has been received.</p>
+        <button class="btn-primary" style="margin-top:16px" onclick="closeQuote()" data-i18n-en="Close">Close</button>
       </div>
     </div>
   </div>
@@ -336,7 +336,7 @@
       const btn = form.querySelector('button[type="submit"]');
       const lang = document.documentElement.lang === 'nl' ? 'nl' : 'en';
       btn.disabled = true;
-      btn.textContent = lang === 'nl' ? 'Verzenden...' : 'Sending...';
+      btn.textContent = lang === 'nl' ? 'Sending...' : 'Sending...';
       try {
         const res = await fetch('/api/quotes', {
           method: 'POST',
@@ -355,10 +355,10 @@
         document.getElementById('quoteSuccess').classList.add('show');
         form.reset();
       } catch (err) {
-        alert(lang === 'nl' ? 'Er is iets misgegaan. Probeer het opnieuw.' : 'Something went wrong. Please try again.');
+        alert(lang === 'nl' ? 'Something went wrong. Please try again.' : 'Something went wrong. Please try again.');
       } finally {
         btn.disabled = false;
-        btn.textContent = lang === 'nl' ? 'Verstuur aanvraag' : 'Send Request';
+        btn.textContent = lang === 'nl' ? 'Send Request' : 'Send Request';
       }
     }
     document.getElementById('quoteModal').addEventListener('click', e => {
@@ -394,89 +394,34 @@
       navDeco: 'Decorating'
     },
     nl: {
-      topBar: 'Diensten voor huis en vastgoed in Nederland',
-      tag: 'Elektrische diensten',
-      title: 'Elektrische diensten in Nederland',
-      desc: 'Elektrische werkzaamheden voor woningen en bedrijven, zoals installatie, herbedrading, inspecties, verlichting en laadpaalinstallatie.',
-      offerLabel: 'Wat wij bieden',
-      included: 'Beschikbare elektrische diensten',
-      features: ['Elektrische installatie en herbedrading', 'Elektrische inspecties', 'Verlichting ontwerpen en installeren', 'Laadpaalinstallatie', 'Woningen en bedrijven'],
-      quote: 'Gratis Offerte',
-      freeQuote: 'OFFERTE',
-      call: 'Offerte aanvragen',
-      sideTitle: 'Vraag een gratis offerte',
-      sideDesc: 'Vertel wat u nodig heeft en verstuur uw aanvraag via het formulier.',
-      ready: 'Klaar om te beginnen?',
-      contact: 'NEEM CONTACT OP',
-      navDistribution: 'Distributie',
-      navHome: 'Schoonmaak',
-      navLogistics: 'Logistiek',
-      navConcierge: 'Conciërgediensten',
-      navMaint: 'Onderhoud',
-      navElec: 'Elektriciteit',
-      navPlumb: 'Loodgieterij',
-      navDeco: 'Schilderen'
+      topBar: 'Home and property services in the Netherlands',
+      tag: 'Electrical',
+      title: 'Electrical Services in the Netherlands',
+      desc: 'Electrical services for homes and businesses include installation, rewiring, inspections, lighting and EV charger installation.',
+      offerLabel: 'What we offer',
+      included: 'Available electrical services',
+      features: ['Electrical installation & rewiring', 'Electrical inspections', 'Lighting design & installation', 'EV charger installation', 'Residential & commercial work'],
+      quote: 'Get a Free Quote',
+      freeQuote: 'FREE QUOTE',
+      call: 'Request a quote',
+      sideTitle: 'Request a free quote',
+      sideDesc: 'Tell us what you need and send your request using the form.',
+      ready: 'Ready to get started?',
+      contact: 'CONTACT US TODAY',
+      navDistribution: 'Distribution',
+      navHome: 'Home Cleaning',
+      navLogistics: 'Logistics',
+      navConcierge: 'Concierge Services',
+      navMaint: 'Maintenance',
+      navElec: 'Electrical',
+      navPlumb: 'Plumbing',
+      navDeco: 'Decorating'
     }
   };
 
-  function setLang(lang) {
-    if (!T[lang]) lang = 'en';
-    localStorage.setItem('cleannova_lang', lang);
-    document.documentElement.lang = lang;
-    document.body.classList.toggle('lang-nl', lang === 'nl');
-    const enBtn = document.getElementById('langEn');
-    const nlBtn = document.getElementById('langNl');
-    if (enBtn) enBtn.classList.toggle('active', lang === 'en');
-    if (nlBtn) nlBtn.classList.toggle('active', lang === 'nl');
-    const t = T[lang];
 
-    document.querySelectorAll('[data-i18n-en][data-i18n-nl]').forEach(el => {
-      el.textContent = el.getAttribute(`data-i18n-${lang}`);
-    });
-    ['alt', 'aria-label', 'placeholder'].forEach(attribute => {
-      const key = attribute === 'aria-label' ? 'aria' : attribute;
-      document.querySelectorAll(`[data-i18n-${key}-en], [data-i18n-${key}-nl]`).forEach(el => {
-        const value = el.getAttribute(`data-i18n-${key}-${lang}`);
-        if (value !== null) el.setAttribute(attribute, value);
+    document.addEventListener('DOMContentLoaded', () => {
       });
-    });
-
-    const map = {
-      'i18n-topBar': t.topBar,
-      'i18n-tag': t.tag,
-      'i18n-title': t.title,
-      'i18n-desc': t.desc,
-      'i18n-offer': t.offerLabel,
-      'i18n-included': t.included,
-      'i18n-quote': t.quote,
-      'i18n-freeQuote': t.freeQuote,
-      'i18n-call': t.call,
-      'i18n-sideTitle': t.sideTitle,
-      'i18n-sideDesc': t.sideDesc,
-      'i18n-ready': t.ready,
-      'i18n-contact': t.contact
-    };
-    Object.keys(map).forEach(id => {
-      const el = document.getElementById(id);
-      if (el) el.textContent = map[id];
-    });
-    document.querySelectorAll('.i18n-quote').forEach(el => { el.textContent = t.quote;
-    });
-    // Nav links
-    document.querySelectorAll('[data-nav]').forEach(el => {
-      const k = el.getAttribute('data-nav');
-      if (t[k]) el.textContent = t[k];
-    });
-    // Features list
-    const fl = document.getElementById('i18n-features');
-    if (fl && t.features) {
-      fl.innerHTML = t.features.map(f => '<li>' + f + '</li>').join('');
-    }
-  }
-  window.setLang = setLang;
-  document.addEventListener('DOMContentLoaded', () => {
-    setLang(localStorage.getItem('cleannova_lang') || 'en');
-  });
 })();
 </script>
 
