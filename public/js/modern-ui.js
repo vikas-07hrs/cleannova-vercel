@@ -1,5 +1,6 @@
 (function () {
   function initMobileNav() {
+    if (document.querySelector("header.site-header[data-shared-header]")) return;
     const header = document.querySelector("header .header-inner");
     if (!header) return;
 

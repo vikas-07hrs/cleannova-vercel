@@ -10,7 +10,10 @@ a,button,input,select,textarea{-webkit-tap-highlight-color:transparent}
 .hero-text{max-width:760px!important}
 .hero h1{max-width:16ch}
 .hero p{max-width:58ch}
-.header-inner{gap:20px}
+.header-inner{display:flex;align-items:center;justify-content:space-between;min-width:0;gap:clamp(8px,1.5vw,20px);flex-wrap:nowrap}
+.header-inner .logo{flex:0 0 auto;min-width:0}
+.header-inner nav{min-width:0;flex:1 1 auto}
+.header-inner .header-actions{flex:0 0 auto;min-width:0}
 header nav{gap:clamp(10px,1.25vw,20px)}
 header nav a{white-space:nowrap}
 .brand-logo{max-height:64px;max-width:210px;object-fit:contain}

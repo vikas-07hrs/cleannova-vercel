@@ -1,5 +1,4 @@
 /* HOLLAND DIENSTEN — New visual identity, December 2026 */
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
 :root{
  --hd-forest:#183F36!important;--hd-forest-deep:#102F29!important;--hd-sage:#829B83!important;
  --hd-copper:#B97850!important;--hd-ivory:#F7F5EF!important;--hd-paper:#FFFEFA!important;
@@ -10,8 +9,8 @@
  --blue:#183F36!important;--radius:14px!important;--shadow:0 18px 50px rgba(24,63,54,.09)!important;
 }
 html{scroll-behavior:smooth;scroll-padding-top:105px;background:var(--hd-ivory)!important}
-body{font-family:'DM Sans',sans-serif!important;background:var(--hd-paper)!important;color:var(--hd-ink)!important;line-height:1.7;overflow-x:clip}
-h1,h2,h3,h4,h5,.logo,.section-title{font-family:'Manrope',sans-serif!important;letter-spacing:-.035em!important;color:var(--hd-forest-deep)}
+body{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif!important;background:var(--hd-paper)!important;color:var(--hd-ink)!important;line-height:1.7;overflow-x:clip}
+h1,h2,h3,h4,h5,.logo,.section-title{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif!important;letter-spacing:-.035em!important;color:var(--hd-forest-deep)}
 p{line-height:1.75}
 .container{max-width:1280px!important}
 .top-bar{background:var(--hd-forest-deep)!important;color:#e9eee8!important;border:0!important;letter-spacing:.035em!important}
@@ -19,13 +18,13 @@ p{line-height:1.75}
 header{background:rgba(255,254,250,.94)!important;border-bottom:1px solid var(--hd-border)!important;box-shadow:0 5px 24px rgba(16,47,41,.045)!important;backdrop-filter:blur(16px)!important}
 .header-inner{min-height:82px!important}
 .brand-logo{max-width:205px!important;max-height:66px!important}
-nav a{font-family:'DM Sans',sans-serif!important;color:#35483f!important;font-weight:600!important;font-size:13px!important;border-radius:8px!important;padding:10px 11px!important}
+nav a{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif!important;color:#35483f!important;font-weight:600!important;font-size:13px!important;border-radius:8px!important;padding:10px 11px!important}
 nav a:hover,nav a.active{background:#edf1e9!important;color:var(--hd-forest)!important;box-shadow:none!important}
 .dropdown-menu,.mobile-nav{background:var(--hd-paper)!important;border:1px solid var(--hd-border)!important;border-radius:12px!important;box-shadow:0 18px 50px rgba(16,47,41,.13)!important}
 .phone{color:var(--hd-forest)!important;font-weight:700!important}
 .lang-switch{background:#f0f1eb!important;border-radius:8px!important;padding:3px!important}
 .lang-switch button.active{background:var(--hd-forest)!important;color:white!important;box-shadow:none!important;border-radius:6px!important}
-button,.btn,.btn-primary,.btn-white,.btn-outline,.btn-accept{font-family:'DM Sans',sans-serif!important;font-weight:700!important;border-radius:8px!important;min-height:46px;transition:transform .2s ease,background .2s ease,box-shadow .2s ease!important}
+button,.btn,.btn-primary,.btn-white,.btn-outline,.btn-accept{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif!important;font-weight:700!important;border-radius:8px!important;min-height:46px;transition:transform .2s ease,background .2s ease,box-shadow .2s ease!important}
 .btn-primary,.btn-accept{background:var(--hd-forest)!important;color:#fff!important;border:1px solid var(--hd-forest)!important;box-shadow:0 8px 20px rgba(24,63,54,.14)!important}
 .btn-primary:hover,.btn-accept:hover{background:var(--hd-forest-deep)!important;transform:translateY(-2px)!important}
 .btn-white{background:var(--hd-paper)!important;color:var(--hd-forest)!important;border:1px solid rgba(255,255,255,.8)!important}
@@ -34,7 +33,7 @@ button,.btn,.btn-primary,.btn-white,.btn-outline,.btn-accept{font-family:'DM San
 .hero,.page-hero{background-color:var(--hd-forest-deep)!important;min-height:650px!important}
 .hero-slide::after,.page-hero::after{background:linear-gradient(90deg,rgba(12,39,32,.82) 0%,rgba(16,47,41,.57) 48%,rgba(16,47,41,.12) 100%)!important}
 .hero-text,.page-hero-text{background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;backdrop-filter:none!important;padding:34px 0!important;max-width:760px!important}
-.hero h1,.page-hero-text h1{font-family:'Manrope',sans-serif!important;font-size:clamp(40px,5.2vw,68px)!important;line-height:1.07!important;letter-spacing:-.055em!important;color:#fff!important;text-shadow:none!important;max-width:15ch!important}
+.hero h1,.page-hero-text h1{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif!important;font-size:clamp(40px,5.2vw,68px)!important;line-height:1.07!important;letter-spacing:-.055em!important;color:#fff!important;text-shadow:none!important;max-width:15ch!important}
 .hero p,.page-hero-text p{font-size:clamp(16px,1.4vw,19px)!important;color:rgba(255,255,255,.88)!important;max-width:58ch!important}
 .hero-badge,.badge{background:rgba(255,255,255,.12)!important;border:1px solid rgba(255,255,255,.34)!important;color:#fff!important;border-radius:999px!important;backdrop-filter:blur(8px)}
 section{scroll-margin-top:100px}
@@ -52,7 +51,7 @@ section{scroll-margin-top:100px}
 .service-card:hover{transform:translateY(-5px)!important;box-shadow:0 18px 38px rgba(24,63,54,.12)!important}
 .service-card>img{height:220px!important;object-fit:cover!important}
 .service-card-body{padding:24px!important}
-.service-card h3{font-family:'Manrope',sans-serif!important;color:var(--hd-forest)!important;font-size:21px!important}
+.service-card h3{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif!important;color:var(--hd-forest)!important;font-size:21px!important}
 .service-card p{color:var(--hd-muted)!important}
 .service-tag{background:#eef2eb!important;border:0!important;color:var(--hd-forest)!important;border-radius:5px!important}
 .service-link{color:var(--hd-copper)!important;font-weight:800!important}
@@ -86,3 +85,38 @@ footer{background:#102F29!important;border-top:0!important}
 @media(max-width:900px){.hero,.page-hero{min-height:590px!important;height:auto!important}.hero-text,.page-hero-text{padding:24px 0!important}.services-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
 @media(max-width:600px){.container{padding-left:19px!important;padding-right:19px!important}.hero,.page-hero{min-height:570px!important}.hero h1,.page-hero-text h1{font-size:clamp(36px,10vw,48px)!important}.hero p,.page-hero-text p{font-size:15px!important}.services-grid{grid-template-columns:1fr!important}.service-card>img{height:215px!important}section{padding-top:66px!important;padding-bottom:66px!important}.header-inner{min-height:70px!important}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+/* Premium footer */
+.hd-premium-footer{background:#102E2B !important;color:#CBD5E1 !important;padding:64px 0 24px !important;border-top:0 !important}
+.hd-premium-footer .hd-footer-inner{max-width:1280px !important;margin:0 auto !important;padding:0 24px !important}
+.hd-premium-footer .hd-footer-grid{display:grid !important;grid-template-columns:repeat(4,minmax(0,1fr)) !important;gap:40px 32px !important;margin-bottom:40px !important}
+.hd-premium-footer .hd-footer-col{min-width:0 !important}
+.hd-premium-footer .hd-footer-logo img{max-width:180px !important;height:auto !important;display:block !important;background:#fff !important;padding:8px !important;border-radius:8px !important}
+.hd-premium-footer .hd-footer-desc{color:#CBD5E1 !important;font-size:14px !important;line-height:1.7 !important;margin:16px 0 !important}
+.hd-premium-footer .hd-footer-hari{color:#14B8A6 !important;font-size:13px !important;text-decoration:none !important;transition:color .2s ease !important;display:inline-block !important;margin-top:8px !important}
+.hd-premium-footer .hd-footer-hari:hover{color:#5EEAD4 !important}
+.hd-premium-footer .hd-footer-heading{color:#fff !important;font-size:17px !important;font-weight:600 !important;margin:0 0 16px !important;text-transform:none !important;letter-spacing:0 !important}
+.hd-premium-footer .hd-footer-link{display:block !important;color:#CBD5E1 !important;font-size:14px !important;line-height:1.6 !important;margin:0 0 8px !important;text-decoration:none !important;transition:color .2s ease !important}
+.hd-premium-footer .hd-footer-link:hover{color:#14B8A6 !important}
+.hd-premium-footer .hd-footer-contact{display:flex !important;align-items:center !important;gap:8px !important}
+.hd-premium-footer .hd-footer-icon{color:#14B8A6 !important;font-style:normal !important}
+.hd-premium-footer .hd-footer-bottom{border-top:1px solid rgba(255,255,255,.12) !important;padding-top:20px !important;display:flex !important;justify-content:space-between !important;align-items:center !important;flex-wrap:wrap !important;gap:12px !important;font-size:13px !important;color:#CBD5E1 !important}
+.hd-premium-footer .hd-footer-bottom a{color:#CBD5E1 !important;text-decoration:none !important;transition:color .2s ease !important}
+.hd-premium-footer .hd-footer-bottom a:hover{color:#14B8A6 !important}
+.hd-premium-footer .hd-footer-bottom-links{display:flex !important;align-items:center !important;gap:8px !important}
+@media (max-width:1024px){.hd-premium-footer .hd-footer-grid{grid-template-columns:repeat(2,minmax(0,1fr)) !important}}
+@media (max-width:640px){.hd-premium-footer .hd-footer-grid{grid-template-columns:1fr !important;gap:32px !important}.hd-premium-footer .hd-footer-bottom{flex-direction:column !important;align-items:flex-start !important}}
+/* Hari Earth service card image: show complete logo */
+.service-card img[alt*="Hari Earth"]{object-fit:contain !important;background:#fff !important;padding:12px !important}
+/* Global Presence section */
+.hd-presence{padding:72px 0 !important}
+.hd-presence-grid{display:grid !important;grid-template-columns:1fr 1fr !important;gap:40px !important;align-items:center !important}
+.hd-presence-visual img{max-width:100% !important;height:auto !important;border-radius:12px !important;background:#eef3f4 !important;padding:12px !important}
+.hd-presence-highlight{margin-bottom:24px !important}
+.hd-presence-badge{display:inline-block !important;background:#eef2eb !important;color:#183f36 !important;font-size:12px !important;font-weight:700 !important;padding:4px 10px !important;border-radius:999px !important;margin-bottom:12px !important}
+.hd-presence-highlight h3{color:#102F29 !important;font-size:28px !important;margin:0 0 8px !important}
+.hd-presence-highlight p{color:#68766F !important;font-size:15px !important;line-height:1.7 !important;margin:0 !important}
+.hd-presence-card{background:#fff !important;border:1px solid #E5E7DF !important;border-radius:12px !important;padding:20px !important}
+.hd-presence-card-label{display:block !important;color:#B97850 !important;font-size:12px !important;font-weight:700 !important;text-transform:uppercase !important;letter-spacing:.1em !important;margin-bottom:8px !important}
+.hd-presence-card h4{color:#102F29 !important;font-size:18px !important;margin:0 0 8px !important}
+.hd-presence-card p{color:#68766F !important;font-size:14px !important;line-height:1.6 !important;margin:0 0 4px !important}
+@media (max-width:768px){.hd-presence-grid{grid-template-columns:1fr !important;gap:24px !important}}

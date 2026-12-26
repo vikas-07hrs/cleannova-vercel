@@ -92,12 +92,6 @@ section{padding:92px 0 !important}
 .cta::before{content:"";position:absolute;width:420px;height:420px;border-radius:50%;right:-140px;top:-180px;background:rgba(25,183,177,.2);filter:blur(5px)}
 .cta h2{position:relative;color:white !important;font-size:clamp(30px,4vw,48px) !important;letter-spacing:-.04em}
 .cta .btn-primary{position:relative;background:linear-gradient(135deg,#1bc2b8,#1677c8) !important}
-footer{background:#05283c !important;border-top:1px solid rgba(255,255,255,.08);padding-top:76px !important}
-.footer-brand .logo{color:white !important}
-.footer-brand p,.footer-col a,.footer-bottom{color:rgba(226,241,248,.68) !important}
-.footer-col h4,.footer-col h3{color:white !important}
-.footer-col a:hover,.footer-bottom a:hover{color:#72e0da !important}
-.footer-bottom{border-top:1px solid rgba(255,255,255,.12) !important}
 /* Modal */
 .modal-overlay{background:rgba(2,25,38,.52) !important;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
 .modal{background:rgba(248,252,253,.88) !important;border:1px solid rgba(255,255,255,.9) !important;border-radius:28px !important;box-shadow:0 30px 90px rgba(0,0,0,.22) !important;backdrop-filter:blur(28px);-webkit-backdrop-filter:blur(28px)}
@@ -646,15 +640,8 @@ section{padding:clamp(64px,7.5vw,92px) 0 !important}
 .cta::before{display:none}
 .cta h2{color:#fff !important;font-size:clamp(27px,4vw,42px) !important;line-height:1.2 !important}
 .cta .btn-primary{background:#087f83 !important}
-footer{background:#142c3b !important;border:0;padding:clamp(44px,6vw,68px) 0 24px !important}
+footer{padding:clamp(44px,6vw,68px) 0 24px !important}
 .footer-grid{grid-template-columns:minmax(220px,1.7fr) repeat(3,minmax(0,1fr)) !important;gap:clamp(20px,3vw,40px) !important}
-.footer-brand .logo{color:#fff !important}
-.footer-brand p,.footer-col a,.footer-bottom{color:#c0cdd3 !important}
-.footer-col h4,.footer-col h3{color:#fff !important}
-.footer-col a:hover,.footer-bottom a:hover{color:#a9d6d2 !important}
-.footer-bottom{border-color:rgba(255,255,255,.16) !important;line-height:1.6}
-.footer-bottom>div{display:flex;flex-wrap:wrap;gap:8px 16px}
-.footer-bottom a{margin-left:0 !important}
 
 /* Service details, quote form and controls */
 .page-hero{height:auto !important;min-height:clamp(440px,48vw,560px) !important;padding:0 !important;background:#203c4c !important;border-radius:0 !important}

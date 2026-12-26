@@ -110,7 +110,7 @@ app.post("/api/partnerships", quoteLimiter, async (req, res) => {
 // ---------- Static assets + 404 ----------
 const publicPath = path.join(__dirname, "..", "public");
 app.use(express.static(publicPath));
-["about","projects","global-presence","contact","privacy-policy","cookie-policy"].forEach(function(p){ app.get("/"+p,(req,res)=>res.sendFile(p+".html",{root:publicPath})); });
+["about","projects","global-presence","contact","privacy-policy","cookie-policy","renewable-energy"].forEach(function(p){ app.get("/"+p,(req,res)=>res.sendFile(p+".html",{root:publicPath})); });
 app.use((_req, res) => {
   res.status(404).type("text/plain").send("Not Found");
 });
@@ -128,6 +128,7 @@ async function handleQuote(body) {
     return { status: 400, error: "Valid email is required." };
   }
   const allowed = [
+    "renewable",
     "distribution",
     "home",
     "logistics",

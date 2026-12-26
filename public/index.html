@@ -11,7 +11,6 @@
   <link rel="alternate" hreflang="en" href="https://www.hollanddiensten.nl/">
   <link rel="alternate" hreflang="nl" href="https://www.hollanddiensten.nl/">
   <link rel="alternate" hreflang="x-default" href="https://www.hollanddiensten.nl/">
-  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
   <meta property="og:type" content="website">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Holland Diensten | Property & Business Services">
@@ -26,9 +25,6 @@
   <meta name="twitter:description" content="Explore Holland Diensten home and property services in the Netherlands: distribution, home cleaning, logistics, concierge services, maintenance, electrical, plumbing and decorating. Request a quote online.">
   <meta name="twitter:image" content="https://www.hollanddiensten.nl/images/home-hero.webp">
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.hollanddiensten.nl/#organization","name":"Holland Diensten","url":"https://www.hollanddiensten.nl/","telephone":"+31641298894","logo":"https://www.hollanddiensten.nl/images/holland-diensten-logo.png","address":{"@type":"PostalAddress","streetAddress":"Landrestraat 1049","postalCode":"2551 BR","addressLocality":"Den Haag","addressCountry":"NL"},"parentOrganization":{"@type":"Organization","name":"Hari Earth","url":"https://www.hariearth.com/"}},{"@type":"WebSite","@id":"https://www.hollanddiensten.nl/#website","name":"Holland Diensten","url":"https://www.hollanddiensten.nl/","publisher":{"@id":"https://www.hollanddiensten.nl/#organization"},"inLanguage":["en","nl"]}]}</script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
     :root {
       --primary: #087CC1;
@@ -46,7 +42,7 @@
     * { margin: 0; padding: 0; box-sizing: border-box; }
     html { scroll-behavior: smooth; }
     body {
-      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       color: var(--text);
       background: var(--white);
       line-height: 1.6;
@@ -612,8 +608,7 @@
 @media(max-width:479px) { .logo .brand-logo, .footer-brand .logo .brand-logo { width:125px; height:33px; } }
   </style>
   <link rel="stylesheet" href="/css/modern-glass.css?v=20261210v9">
-  <script src="/js/modern-ui.js?v=20261008v7" defer></script>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="/js/cookie-consent.js" defer></script>
   <link rel="stylesheet" href="/css/hari-theme.css">
   <link rel="stylesheet" href="/css/premium-updates.css?v=20261224v3">
   <link rel="stylesheet" href="/css/holland-identity.css?v=20261224v3">
@@ -634,58 +629,8 @@
   </div>
 
   <!-- Top bar -->
-  <div class="top-bar">
-    <span data-i18n="topBar">Home and property services in the Netherlands</span>
-  </div>
-
-  <!-- Header -->
-  <header>
-    <div class="container header-inner">
-      <a href="/#home" class="logo" onclick="navigateHomeSection('home', event)">
-        <img class="brand-logo" src="/images/holland-diensten-logo.png" alt="Holland Diensten"></a>
-      <nav>
-        <a href="/#home" onclick="navigateHomeSection('home', event)" data-i18n="navHome">Home</a>
-        <a href="/#about" onclick="navigateHomeSection('about', event)" data-i18n="navAbout">About</a>
-        <div class="nav-dropdown">
-          <a href="/#services" onclick="navigateHomeSection('services', event)" data-i18n="navServices">Services</a>
-          <div class="dropdown-menu">
-            <a href="/distribution.html" data-i18n="navDistribution">Distribution</a>
-            <a href="/home-cleaning.html" data-i18n="navHomeClean">Home Cleaning</a>
-            <a href="/logistics.html" data-i18n="navLogistics">Logistics</a>
-            <a href="/concierge-services.html" data-i18n="navConcierge">Concierge Services</a>
-            <a href="/maintenance.html" data-i18n="navMaint">Maintenance</a>
-            <a href="/electrical.html" data-i18n="navElec">Electrical</a>
-            <a href="/plumbing.html" data-i18n="navPlumb">Plumbing</a>
-            <a href="/decorating.html" data-i18n="navDeco">Decorating</a>
-          </div>
-        </div>
-        <a href="/#why-us" onclick="navigateHomeSection('why-us', event)" data-i18n="navWhy">Why Us</a>
-        <a href="/#contact" onclick="navigateHomeSection('contact', event)" data-i18n="navContact">Contact</a>
-      </nav>
-      <div class="header-actions">
-        <div class="lang-switch">
-          <button class="active" onclick="setLang('en')" id="langEn">EN</button>
-          <button onclick="setLang('nl')" id="langNl">NL</button>
-        </div>
-        <button class="btn-primary" onclick="openQuote()" data-i18n="freeQuote">FREE QUOTE</button>
-        <button class="menu-toggle" onclick="toggleMobile()" aria-label="Menu">☰</button>
-      </div>
-    </div>
-  </header>
-
-  <!-- Mobile nav -->
-  <div class="mobile-overlay" id="mobileOverlay" onclick="toggleMobile()"></div>
-  <div class="mobile-nav" id="mobileNav">
-    <a href="/distribution.html" data-i18n="navDistribution">Distribution</a>
-    <a href="/home-cleaning.html" data-i18n="navHomeClean">Home Cleaning</a>
-    <a href="/logistics.html" data-i18n="navLogistics">Logistics</a>
-    <a href="/concierge-services.html" data-i18n="navConcierge">Concierge Services</a>
-    <a href="/maintenance.html" data-i18n="navMaint">Maintenance</a>
-    <a href="/electrical.html" data-i18n="navElec">Electrical</a>
-    <a href="/plumbing.html" data-i18n="navPlumb">Plumbing</a>
-    <a href="/decorating.html" data-i18n="navDeco">Decorating</a>
-    <button class="btn-primary" style="width:100%;margin-top:16px" onclick="toggleMobile(); openQuote()" data-i18n="freeQuote">FREE QUOTE</button>
-  </div>
+  <div data-site-header></div>
+  <script src="/js/site-header.js?v=20261226v1"></script>
 
   <!-- HOME PAGE -->
   <div id="homePage">
@@ -725,29 +670,7 @@
       <div class="hero-dots" id="heroDots"></div>
     </section>
 
-    <!-- Stats -->
-    <div class="stats">
-      <div class="container">
-        <div class="stats-grid">
-          <div class="stat-item">
-            <div class="stat-num">8</div>
-            <div class="stat-label" data-i18n="statYears">Service categories</div>
-          </div>
-          <div class="stat-item">
-            <div class="stat-num">2</div>
-            <div class="stat-label" data-i18n="statDivisions">Customer types</div>
-          </div>
-          <div class="stat-item">
-            <div class="stat-num">EN / NL</div>
-            <div class="stat-label" data-i18n="statProjects">Site languages</div>
-          </div>
-          <div class="stat-item">
-            <div class="stat-num">1</div>
-            <div class="stat-label" data-i18n="statEmergency">Quote request form</div>
-          </div>
-        </div>
-      </div>
-    </div>
+    <!-- Stats removed -->
 
     <!-- About -->
     <section id="about">
@@ -785,6 +708,17 @@
         <p class="section-desc" data-i18n="servicesDesc">Explore distribution, home cleaning, logistics, concierge services, maintenance, electrical, plumbing and decorating for the Netherlands.</p>
 
         <div class="services-grid">
+          <article class="service-card" id="svc-renewable">
+            <a class="service-card-link" href="https://www.hariearth.com/" target="_blank" rel="noopener noreferrer">
+              <img src="/images/hari-earth-logo.webp" alt="Hari Earth - Parent Company" loading="lazy" width="400" height="200" style="object-fit:contain;background:#fff;padding:12px;">
+              <div class="service-card-body">
+                <span class="service-tag">Hari Earth – Parent Company</span>
+                <h3>Renewable Energy & Sustainable Solutions</h3>
+                <p>Explore renewable energy and sustainable solutions through Hari Earth, the parent company of Holland Diensten.</p>
+                <span class="service-link">Discover Hari Earth →</span>
+              </div>
+            </a>
+          </article>
           <article class="service-card" id="svc-distribution">
             <a class="service-card-link" href="/distribution.html">
               <img src="/images/service-distribution.webp" alt="A warehouse worker reviewing inventory in an aisle" loading="lazy" width="400" height="200">
@@ -902,7 +836,7 @@
     </section>
 
     <!-- CTA -->
-    <section class="hari-group" id="group"><div class="container"><img src="/images/hari-earth-logo.webp" alt="Hari Earth - Parent Company" style="display:block;max-width:240px;width:100%;height:auto;object-fit:contain;background:#fff;padding:12px;border-radius:8px;margin:0 auto 20px;"><h2 data-i18n="groupTitle">Part of a wider vision: Hari Earth Group</h2><p data-i18n="groupText">Holland Diensten operates as part of the Hari Earth Group, connecting its Netherlands service activities with the wider corporate group.</p><a href="https://www.hariearth.com/" target="_blank" rel="noopener" data-i18n="groupLink">Visit Hari Earth</a></div></section>
+    <section class="hari-group" id="group"><div class="container" style="display:flex;align-items:center;gap:32px;flex-wrap:wrap"><div style="flex:0 0 auto"><img src="/images/hari-earth-logo.webp" alt="Hari Earth - Parent Company" style="display:block;max-width:240px;width:100%;height:auto;object-fit:contain;background:#fff;padding:12px;border-radius:8px;"></div><div style="flex:1 1 300px;min-width:0"><h2 data-i18n="groupTitle">Part of a wider vision: Hari Earth Group</h2><p data-i18n="groupText">Holland Diensten operates as part of the Hari Earth Group, connecting its Netherlands service activities with the wider corporate group. Hari Earth is the parent company; Holland Diensten is its subsidiary.</p><a href="https://www.hariearth.com/" target="_blank" rel="noopener" data-i18n="groupLink">Visit Hari Earth</a></div></div></section>
     <section class="cta" id="contact">
       <div class="container">
         <div class="cta-copy">
@@ -969,49 +903,53 @@
   </div>
 
   <!-- Footer -->
-  <footer>
-    <div class="container">
-      <div class="footer-grid">
-        <div class="footer-brand">
-          <a href="#home" class="logo" onclick="showHome()">
-            <img class="brand-logo" src="/images/holland-diensten-logo.png" alt="Holland Diensten"></a>
-          <p data-i18n="footerTagline">Home and property services in the Netherlands.</p>
-          <a href="/#home" aria-label="Holland Diensten home"><img class="footer-illustration" src="/images/home-interior.webp" alt="Bright contemporary living room with white furniture" width="320" height="160" loading="lazy" decoding="async"></a>
+  <footer class="hd-premium-footer">
+    <div class="hd-footer-inner">
+      <div class="hd-footer-grid">
+        <div class="hd-footer-col hd-footer-brand">
+          <a href="/#home" class="hd-footer-logo" onclick="navigateHomeSection('home', event)"><img src="/images/holland-diensten-logo.png" alt="Holland Diensten"></a>
+          <p class="hd-footer-desc">Holland Diensten delivers reliable home, property and sustainable energy services across the Netherlands. We are committed to quality workmanship, professional service and long-term customer satisfaction.</p>
+          <a href="https://www.hariearth.com/" target="_blank" rel="noopener" class="hd-footer-hari">Part of Hari Earth Group</a>
         </div>
-        <div class="footer-col">
-          <h3 data-i18n="footerServices">Services</h3>
-          <a href="/distribution.html" data-i18n="navDistribution">Distribution</a>
-          <a href="/home-cleaning.html" data-i18n="navHomeClean">Home Cleaning</a>
-          <a href="/logistics.html" data-i18n="navLogistics">Logistics</a>
-          <a href="/concierge-services.html" data-i18n="navConcierge">Concierge Services</a>
-          <a href="/maintenance.html" data-i18n="navMaint">Maintenance</a>
-          <a href="/electrical.html" data-i18n="navElec">Electrical</a>
-          <a href="/plumbing.html" data-i18n="navPlumb">Plumbing</a>
-          <a href="/decorating.html" data-i18n="navDeco">Decorating</a>
+        <div class="hd-footer-col">
+          <h3 class="hd-footer-heading">Quick Links</h3>
+          <a href="/#home" class="hd-footer-link">Home</a>
+          <a href="/#about" class="hd-footer-link">About Us</a>
+          <a href="/#services" class="hd-footer-link">Our Services</a>
+          <a href="/projects" class="hd-footer-link">Projects</a>
+          <a href="/global-presence" class="hd-footer-link">Global Presence</a>
+          <a href="/#reviews" class="hd-footer-link">Reviews</a>
+          <a href="/#contact" class="hd-footer-link">Contact</a>
         </div>
-        <div class="footer-col">
-          <h3 data-i18n="footerCompany">Company</h3>
-          <a href="#about" onclick="showHome()" data-i18n="footerAbout">About Us</a>
-          <a href="#contact" onclick="showHome(); openQuote()" data-i18n="footerContact">Contact Us</a>
-          <a href="#privacy" onclick="showPage('privacy')" data-i18n="footerPrivacy">Privacy Policy</a>
-          <a href="#cookies" onclick="showPage('cookies')" data-i18n="footerCookies">Cookie Policy</a>
-          <a href="#terms" onclick="showPage('terms')" data-i18n="footerTerms">Terms &amp; Conditions</a>
+        <div class="hd-footer-col">
+          <h3 class="hd-footer-heading">Our Services</h3>
+          <a href="/renewable-energy.html" class="hd-footer-link">Renewable Energy &amp; Sustainable Solutions</a>
+          <a href="/distribution.html" class="hd-footer-link">Distribution Services</a>
+          <a href="/home-cleaning.html" class="hd-footer-link">Home Cleaning Services</a>
+          <a href="/logistics.html" class="hd-footer-link">Logistics Services</a>
+          <a href="/concierge-services.html" class="hd-footer-link">Concierge Services</a>
+          <a href="/maintenance.html" class="hd-footer-link">Property Maintenance</a>
+          <a href="/electrical.html" class="hd-footer-link">Electrical Services</a>
+          <a href="/plumbing.html" class="hd-footer-link">Plumbing Services</a>
+          <a href="/decorating.html" class="hd-footer-link">Painting &amp; Decorating</a>
         </div>
-        <div class="footer-col">
-          <h3 data-i18n="footerContact">Contact</h3>
-          <a href="tel:+31641298894">+31641298894</a><a href="https://maps.google.com/?q=Landrestraat+1049,+2551+BR+Den+Haag,+Netherlands" target="_blank" rel="noopener">Landrestraat 1049, 2551 BR Den Haag, Netherlands</a><a href="mailto:info@hollanddiensten.com">info@hollanddiensten.com</a>
+        <div class="hd-footer-col">
+          <h3 class="hd-footer-heading">Contact Us</h3>
+          <a href="mailto:info@hollanddiensten.com" class="hd-footer-link hd-footer-contact"><span class="hd-footer-icon">&#9993;</span> info@hollanddiensten.com</a>
+          <a href="tel:+31641298894" class="hd-footer-link hd-footer-contact"><span class="hd-footer-icon">&#9742;</span> +31 6 4129 8894</a>
+          <p class="hd-footer-link hd-footer-contact"><span class="hd-footer-icon">&#128205;</span> Landrestraat 1049, 2551 BR Den Haag, Netherlands</p>
         </div>
       </div>
-      <div class="footer-bottom">
-        <span>© 2026 Holland Diensten. <span data-i18n="allRights">All rights reserved.</span> · Design by <a href="https://rakpal.com" target="_blank" rel="noopener" style="color:var(--primary);margin-left:4px">Rakpal.com</a></span>
-        <div>
-          <a href="#privacy" onclick="showPage('privacy')" data-i18n="footerPrivacy">Privacy</a>
-          <a href="#cookies" onclick="showPage('cookies')" data-i18n="footerCookies">Cookies</a>
-          <a href="#terms" onclick="showPage('terms')" data-i18n="footerTerms">T&amp;Cs</a>
-        </div>
+      <div class="hd-footer-bottom">
+        <span>&copy; <span id="footerYear"></span> Holland Diensten. All rights reserved.</span>
+        <span class="hd-footer-bottom-links">
+          <a href="#privacy" onclick="showPage('privacy')">Privacy Policy</a>
+          <span>|</span>
+          <a href="#" onclick="hdCookie.open();return false;">Cookie Settings</a>
+        </span>
       </div>
     </div>
-    <div class="hari-line"><a href="https://www.hariearth.com/" target="_blank" rel="noopener">Hari Earth Group</a></div>
+    <script>document.getElementById('footerYear').textContent=new Date().getFullYear();</script>
   </footer>
 
   <div class="service-preview-overlay" id="servicePreview" aria-hidden="true">
@@ -1054,6 +992,7 @@
             <label data-i18n="labelService">Service *</label>
             <select name="service" required>
               <option value="" data-i18n="selectService">Select a service…</option>
+              <option value="renewable" data-i18n="navRenewable">Renewable Energy & Sustainable Solutions</option>
               <option value="distribution" data-i18n="navDistribution">Distribution</option>
               <option value="home" data-i18n="navHomeClean">Home Cleaning</option>
               <option value="logistics" data-i18n="navLogistics">Logistics</option>
@@ -1107,8 +1046,7 @@
         heroTitle: "Professional Property & Business Services Across the Netherlands",
         heroDesc: "Practical solutions for homes and businesses, from property maintenance and cleaning to logistics, distribution and technical services.",
         findOutMore: "Explore Our Services", getQuote: "Request a Free Quote",
-        statYears: "Service categories", statDivisions: "Customer types",
-        statProjects: "Site languages", statEmergency: "Quote request form",
+
         aboutLabel: "About Holland Diensten",
         aboutTitle: "Home and Property Services in the Netherlands",
         aboutP1: "Holland Diensten offers eight services for homes and businesses: distribution, home cleaning, logistics, concierge services, maintenance, electrical work, plumbing and decorating.",
@@ -1187,8 +1125,7 @@
         heroTitle: "Professionele vastgoed- en zakelijke diensten in heel Nederland",
         heroDesc: "Praktische oplossingen voor woningen en bedrijven, van vastgoedonderhoud en schoonmaak tot logistiek, distributie en technische diensten.",
         findOutMore: "Bekijk onze diensten", getQuote: "Gratis offerte aanvragen",
-        statYears: "Dienstcategorieën", statDivisions: "Klantgroepen",
-        statProjects: "Talen op de website", statEmergency: "Offerteformulier",
+
         aboutLabel: "Over Holland Diensten",
         aboutTitle: "Diensten voor huis en vastgoed in Nederland",
         aboutP1: "Holland Diensten biedt acht diensten voor woningen en bedrijven: distributie, schoonmaak, logistiek, conciërgediensten, onderhoud, elektrische werkzaamheden, loodgieterswerk en schilderwerk.",
@@ -1515,12 +1452,12 @@
 
     // ===== Cookies =====
     function acceptCookies() {
-      localStorage.setItem('cleannova_cookies', 'accepted');
-      document.getElementById('cookieBanner').classList.remove('show');
+      if (window.hdCookie) window.hdCookie.set({ necessary:true, functional:true, analytics:true, marketing:true });
+      var b = document.getElementById('cookieBanner'); if (b) b.classList.remove('show');
     }
     function declineCookies() {
-      localStorage.setItem('cleannova_cookies', 'declined');
-      document.getElementById('cookieBanner').classList.remove('show');
+      if (window.hdCookie) window.hdCookie.set({ necessary:true, functional:false, analytics:false, marketing:false });
+      var b = document.getElementById('cookieBanner'); if (b) b.classList.remove('show');
     }
 
     // ===== Mobile =====
@@ -1546,7 +1483,7 @@
       setLang(currentLang);
       const linkedPage = location.hash.slice(1);
       if (['privacy', 'cookies', 'terms'].includes(linkedPage)) showPage(linkedPage);
-      if (!localStorage.getItem('cleannova_cookies')) {
+      if (!window.hdCookie || !window.hdCookie.get()) {
         setTimeout(() => document.getElementById('cookieBanner').classList.add('show'), 800);
       }
       // Close modal on overlay click
@@ -1555,7 +1492,6 @@
       });
     });
   </script>
-<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
 <script src="/js/home-extra.js?v=20261224v5"></script>
 </body>
 </html>
